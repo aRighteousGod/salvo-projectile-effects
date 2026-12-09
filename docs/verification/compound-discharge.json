@@ -1,0 +1,428 @@
+{
+  "native": "nexus-2026.1.0-beta.3-d2d065a2-blender-5.3.0",
+  "fps": 60,
+  "families": {
+    "compound": {
+      "roles": {
+        "attached": {
+          "sheet": "compound-final-attached.png",
+          "frames": 240,
+          "visible": 240,
+          "unique": 240,
+          "sha256": "c71eb6ae86831f4787346845154ddf466360ff6fe40e396004ad7a9982e5f6b1",
+          "median_coverage_game_pixels": 199.14
+        },
+        "free": {
+          "sheet": "compound-final-free.png",
+          "frames": 23,
+          "visible": 21,
+          "unique": 22,
+          "sha256": "21b50b2f23d29fa0ec827998a2367e512cbb302d05c3a7e04f77cf3af3897515",
+          "median_coverage_game_pixels": 132.77
+        },
+        "free2": {
+          "sheet": "compound-final-free2.png",
+          "frames": 27,
+          "visible": 26,
+          "unique": 27,
+          "sha256": "bdf2e7c2c31e4bdc1ea53a894244ff10631489fb9524d7b8fbdf23ad03e8adc7",
+          "median_coverage_game_pixels": 195.33
+        },
+        "free3": {
+          "sheet": "compound-final-free3.png",
+          "frames": 23,
+          "visible": 20,
+          "unique": 21,
+          "sha256": "1f2454b8c29c8561f63df512881158e0c4e76229faf079ce9a6d068a1c809a0e",
+          "median_coverage_game_pixels": 319.86
+        },
+        "free4": {
+          "sheet": "compound-final-free4.png",
+          "frames": 18,
+          "visible": 16,
+          "unique": 17,
+          "sha256": "4819f69408466b24c1f5d4d4c6fbbe1200922a0a061f8fcc0d7f5f98bd26da4e",
+          "median_coverage_game_pixels": 71.2
+        },
+        "free5": {
+          "sheet": "compound-final-free5.png",
+          "frames": 29,
+          "visible": 28,
+          "unique": 29,
+          "sha256": "45a06c16bf22edd59c75c37c0f0f3fe276b1d34f60f329307844ad73ce91f0d3",
+          "median_coverage_game_pixels": 153.49
+        },
+        "free6": {
+          "sheet": "compound-final-free6.png",
+          "frames": 28,
+          "visible": 24,
+          "unique": 25,
+          "sha256": "d04523390eec3e5891dc48078e7544c7d3d69640317f83c2cd989e1302434138",
+          "median_coverage_game_pixels": 362.35
+        },
+        "free7": {
+          "sheet": "compound-final-free7.png",
+          "frames": 19,
+          "visible": 16,
+          "unique": 17,
+          "sha256": "af4b5627a1e745c698f1f37f8a646849bad4e33f2b0d28a3de75396c7d4861d8",
+          "median_coverage_game_pixels": 104.3
+        },
+        "free8": {
+          "sheet": "compound-final-free8.png",
+          "frames": 27,
+          "visible": 25,
+          "unique": 26,
+          "sha256": "28dcd06ad1fa5c991a809af7dd316ed2d2c47944cbac4be3478e2ae80733a375",
+          "median_coverage_game_pixels": 186.95
+        },
+        "free9": {
+          "sheet": "compound-final-free9.png",
+          "frames": 31,
+          "visible": 30,
+          "unique": 31,
+          "sha256": "fbb9f7907f9a293c4faa3d7181e94ab987f423317572fbf63170c1680caf1b51",
+          "median_coverage_game_pixels": 421.13
+        },
+        "free10": {
+          "sheet": "compound-final-free10.png",
+          "frames": 20,
+          "visible": 18,
+          "unique": 19,
+          "sha256": "e8dc4b0c7dea552ed30ba09eb0c61c0af741fa44867905a5c4049c59e6c8adbe",
+          "median_coverage_game_pixels": 116.53
+        },
+        "free11": {
+          "sheet": "compound-final-free11.png",
+          "frames": 24,
+          "visible": 19,
+          "unique": 20,
+          "sha256": "e3c887030ef5920fe1db8842e9a568c7db7fb436e3cdb4d1416732531a195883",
+          "median_coverage_game_pixels": 217.81
+        }
+      },
+      "render": {
+        "gpu": "NVIDIA GeForce GTX 1080",
+        "samples": 1024,
+        "min_samples": 64,
+        "threshold": 0.009999999776482582,
+        "native_sha256": "2511b4e737d0ef6133fbbe99f4e4de56ad937d9406a7666358f50acd362011e9",
+        "native_cache": "native",
+        "roles": {
+          "attached": 240,
+          "free": 23,
+          "free2": 27,
+          "free3": 23,
+          "free4": 18,
+          "free5": 29,
+          "free6": 28,
+          "free7": 19,
+          "free8": 27,
+          "free9": 31,
+          "free10": 20,
+          "free11": 24
+        },
+        "quality": "final",
+        "tile": 128,
+        "particles": 23616,
+        "release_size": 192
+      },
+      "sheets": {
+        "compound-primary.png": "c71eb6ae86831f4787346845154ddf466360ff6fe40e396004ad7a9982e5f6b1",
+        "compound-accent.png": "7dfbd0fdc225307022dfa8ede7f3014ad574db9cd00e633f4412ef04ef5fbfcc",
+        "compound-release-1.png": "21b50b2f23d29fa0ec827998a2367e512cbb302d05c3a7e04f77cf3af3897515",
+        "compound-release-2.png": "bdf2e7c2c31e4bdc1ea53a894244ff10631489fb9524d7b8fbdf23ad03e8adc7",
+        "compound-release-3.png": "1f2454b8c29c8561f63df512881158e0c4e76229faf079ce9a6d068a1c809a0e",
+        "compound-release-4.png": "4819f69408466b24c1f5d4d4c6fbbe1200922a0a061f8fcc0d7f5f98bd26da4e",
+        "compound-release-5.png": "45a06c16bf22edd59c75c37c0f0f3fe276b1d34f60f329307844ad73ce91f0d3",
+        "compound-release-6.png": "d04523390eec3e5891dc48078e7544c7d3d69640317f83c2cd989e1302434138",
+        "compound-release-7.png": "af4b5627a1e745c698f1f37f8a646849bad4e33f2b0d28a3de75396c7d4861d8",
+        "compound-release-8.png": "28dcd06ad1fa5c991a809af7dd316ed2d2c47944cbac4be3478e2ae80733a375",
+        "compound-release-9.png": "fbb9f7907f9a293c4faa3d7181e94ab987f423317572fbf63170c1680caf1b51",
+        "compound-release-10.png": "e8dc4b0c7dea552ed30ba09eb0c61c0af741fa44867905a5c4049c59e6c8adbe",
+        "compound-release-11.png": "e3c887030ef5920fe1db8842e9a568c7db7fb436e3cdb4d1416732531a195883"
+      }
+    }
+  },
+  "release_handoff_lifetime_period": {
+    "compound": [
+      [
+        7,
+        23,
+        240
+      ],
+      [
+        23,
+        27,
+        240
+      ],
+      [
+        49,
+        23,
+        240
+      ],
+      [
+        75,
+        18,
+        240
+      ],
+      [
+        90,
+        29,
+        240
+      ],
+      [
+        112,
+        28,
+        240
+      ],
+      [
+        140,
+        19,
+        240
+      ],
+      [
+        157,
+        27,
+        240
+      ],
+      [
+        180,
+        31,
+        240
+      ],
+      [
+        199,
+        20,
+        240
+      ],
+      [
+        216,
+        24,
+        240
+      ]
+    ]
+  },
+  "quality": "Regular Final",
+  "volleys": [
+    {
+      "tick": 7,
+      "lifetime": 23,
+      "paths": 48,
+      "minimum_transparent_margin": 22,
+      "yellow_atlas_pixels": 1950,
+      "cyan_atlas_pixels": 8293,
+      "head_speed_game_px_per_tick": [
+        2.42,
+        6.52
+      ],
+      "native_outer_wave_pixels": 2334
+    },
+    {
+      "tick": 23,
+      "lifetime": 27,
+      "paths": 64,
+      "minimum_transparent_margin": 25,
+      "yellow_atlas_pixels": 6933,
+      "cyan_atlas_pixels": 8252,
+      "head_speed_game_px_per_tick": [
+        2.11,
+        6.13
+      ],
+      "native_outer_wave_pixels": 2709
+    },
+    {
+      "tick": 49,
+      "lifetime": 23,
+      "paths": 84,
+      "minimum_transparent_margin": 28,
+      "yellow_atlas_pixels": 6148,
+      "cyan_atlas_pixels": 11115,
+      "head_speed_game_px_per_tick": [
+        2.24,
+        6.91
+      ],
+      "native_outer_wave_pixels": 3453
+    },
+    {
+      "tick": 75,
+      "lifetime": 18,
+      "paths": 26,
+      "minimum_transparent_margin": 32,
+      "yellow_atlas_pixels": 7,
+      "cyan_atlas_pixels": 3926,
+      "head_speed_game_px_per_tick": [
+        2.98,
+        7.45
+      ],
+      "native_outer_wave_pixels": 673
+    },
+    {
+      "tick": 90,
+      "lifetime": 29,
+      "paths": 58,
+      "minimum_transparent_margin": 33,
+      "yellow_atlas_pixels": 7414,
+      "cyan_atlas_pixels": 4798,
+      "head_speed_game_px_per_tick": [
+        1.64,
+        5.54
+      ],
+      "native_outer_wave_pixels": 1247
+    },
+    {
+      "tick": 112,
+      "lifetime": 28,
+      "paths": 92,
+      "minimum_transparent_margin": 17,
+      "yellow_atlas_pixels": 14553,
+      "cyan_atlas_pixels": 10576,
+      "head_speed_game_px_per_tick": [
+        2.42,
+        8.75
+      ],
+      "native_outer_wave_pixels": 4295
+    },
+    {
+      "tick": 140,
+      "lifetime": 19,
+      "paths": 34,
+      "minimum_transparent_margin": 29,
+      "yellow_atlas_pixels": 88,
+      "cyan_atlas_pixels": 5377,
+      "head_speed_game_px_per_tick": [
+        2.44,
+        7.18
+      ],
+      "native_outer_wave_pixels": 1028
+    },
+    {
+      "tick": 157,
+      "lifetime": 27,
+      "paths": 72,
+      "minimum_transparent_margin": 32,
+      "yellow_atlas_pixels": 5045,
+      "cyan_atlas_pixels": 9008,
+      "head_speed_game_px_per_tick": [
+        1.86,
+        5.83
+      ],
+      "native_outer_wave_pixels": 2202
+    },
+    {
+      "tick": 180,
+      "lifetime": 31,
+      "paths": 108,
+      "minimum_transparent_margin": 5,
+      "yellow_atlas_pixels": 15500,
+      "cyan_atlas_pixels": 16874,
+      "head_speed_game_px_per_tick": [
+        2.59,
+        9.13
+      ],
+      "native_outer_wave_pixels": 5431
+    },
+    {
+      "tick": 199,
+      "lifetime": 20,
+      "paths": 42,
+      "minimum_transparent_margin": 26,
+      "yellow_atlas_pixels": 1359,
+      "cyan_atlas_pixels": 4871,
+      "head_speed_game_px_per_tick": [
+        2.52,
+        6.8
+      ],
+      "native_outer_wave_pixels": 1536
+    },
+    {
+      "tick": 216,
+      "lifetime": 24,
+      "paths": 78,
+      "minimum_transparent_margin": 25,
+      "yellow_atlas_pixels": 2375,
+      "cyan_atlas_pixels": 13447,
+      "head_speed_game_px_per_tick": [
+        2.18,
+        7.44
+      ],
+      "native_outer_wave_pixels": 3668
+    }
+  ],
+  "spark_paths_per_loop": 706,
+  "period_ticks": 240,
+  "release_frame_pixels": 192,
+  "attached_frame_pixels": 128,
+  "plate_count": {
+    "single_sprite_reference_pixels": 865,
+    "new_plate_pixels": 871,
+    "default_particle_pixels": 2740,
+    "reference_bounds": [
+      25,
+      55
+    ],
+    "new_bounds": [
+      25,
+      55
+    ],
+    "default_bounds": [
+      53,
+      74
+    ],
+    "lean_teal_pixels": 785,
+    "standard_teal_pixels": 785
+  },
+  "loop_boundary_exact": true,
+  "native_two_cycle_comparison": {
+    "frame_mae_max": 0.0,
+    "frame_mae_median": 0.0,
+    "wrap_mae": [
+      0.028340657552083332,
+      0.028340657552083332
+    ],
+    "primary_atlas_wrap_mae": 0.04122083078022876
+  },
+  "package_sha256": "4bd2f475809a0cf02d9244069b12c07a0d3164ff96bb97248e2f7a4eab897263",
+  "sprite_files_changed": [
+    "graphics/bullet-lingering/compound-release-1.png",
+    "graphics/bullet-lingering/compound-release-2.png",
+    "graphics/bullet-lingering/compound-release-3.png",
+    "graphics/bullet-lingering/compound-release-4.png",
+    "graphics/bullet-lingering/compound-release-5.png",
+    "graphics/bullet-lingering/compound-release-6.png",
+    "graphics/bullet-lingering/compound-release-7.png",
+    "graphics/bullet-lingering/compound-release-8.png",
+    "graphics/bullet-lingering/compound-release-9.png",
+    "graphics/bullet-lingering/compound-release-10.png",
+    "graphics/bullet-lingering/compound-release-11.png"
+  ],
+  "native_moving_target": [
+    {
+      "fidelity": "lean",
+      "former_anchor_changed_pixels": 847,
+      "new_anchor_changed_pixels": 10184
+    },
+    {
+      "fidelity": "standard",
+      "former_anchor_changed_pixels": 883,
+      "new_anchor_changed_pixels": 10146
+    }
+  ],
+  "native_solver_samples_per_tick": 23616,
+  "attached_geometry_scale": 0.75,
+  "median_rendered_plate_ratio": {
+    "width": 1.0,
+    "height": 1.0
+  },
+  "native_frames_per_fidelity": 240,
+  "spark_bounds": {
+    "native_sparks_past_old_bounds": 55,
+    "frames_past_old_bounds": 73,
+    "checked_frames": 269,
+    "half_frame_world_units": 1.9874999999999998,
+    "maximum_kernel_extent": 1.8856171369552612
+  },
+  "quill_review_comments": "void main() {\n  // The petrol plate is easiest to pick out on sand. On charcoal the cyan hooks stand out, and the gaps between them keep the individual strokes readable even at the tick-188 peak.\n  // Ticks 14 and 30 put the densest hooks on opposite sides of the plate, so the reversal reads. At 56 the fan wraps around both ends. The narrow cyan rakes at 81 and 146 give the broader beats room, and the long gold arcs at 120 give that wave weight.\n  // Tick 188 has the fullest ring with a clear opening at its center. The echo at 205 contracts to one side. At 224 the resolve spreads again, but cyan carries most of it and only scattered yellow tips remain.\n  // A few detached cyan flecks are still visible at 234. The sampled plates at 238, 239, 0 and 1 match on both backgrounds, so the cut itself reads cleanly. A small cyan glint is already visible at 6 and brightens at 7.\n  // One improvement: hold the bare tick-0 plate through tick 6 so the first visible glint lands on the scored tick 7.\n  particle.velocity *= 1.0;\n}",
+  "design_consultation": "Prior 240-tick choreography retains Quill's separate brightness envelopes, late broad peak and gold-to-cyan finish.",
+  "render_review_refinement": "The first contact flash remains on tick 7."
+}

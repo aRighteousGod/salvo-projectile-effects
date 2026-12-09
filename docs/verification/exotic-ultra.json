@@ -1,0 +1,1252 @@
+{
+  "native": {
+    "factorio": "2.1.25",
+    "sha256": "21c4818560c4a9edf1a63d4e15cd6a38e97f44287d3db0e998872193e7e296a2",
+    "takes": 44,
+    "frames": 10810,
+    "settings": [
+      "lean",
+      "standard"
+    ],
+    "delivery": [
+      "projectile",
+      "instant"
+    ],
+    "stationary_impact_samples": 1008,
+    "review_webp_bytes": 2258054
+  },
+  "cycles": {
+    "samples": 4096,
+    "minimum_samples": 128,
+    "adaptive_threshold": 0.003,
+    "supersampling_per_axis": 2,
+    "rgba_page_bits": 16
+  },
+  "families": {
+    "oxyfluoride": {
+      "render": {
+        "gpu": "NVIDIA GeForce GTX 1080",
+        "samples": 4096,
+        "min_samples": 128,
+        "threshold": 0.003000000026077032,
+        "native_sha256": "394021848f3110ba61a87fd03f952f7f7a023b0df3d4c583516104007415e29b",
+        "native_cache": "native-detail",
+        "roles": {
+          "attached": 96,
+          "free": 48
+        },
+        "quality": "ultra",
+        "tile": 256,
+        "particles": 1024
+      },
+      "sheets": {
+        "oxyfluoride-primary.png": {
+          "sha256_before": "0b8ecb6f7cd6e5bd66c76cf9669c34881fc4dd81368034c577e32c0c85232a93",
+          "sha256_ultra": "d3abe31c7d03b39f802dfc7f8da651b1157ed3451fad565ef1b4689d8f9ea9c7",
+          "frames": 96,
+          "cell_size": 128,
+          "minimum_clear_pixels": 22,
+          "alpha_mass_ratio": 1.0001,
+          "median_center_shift_pixels": 0.008
+        },
+        "oxyfluoride-release-1.png": {
+          "sha256_before": "07ab5aab8f2c593610eeb0f2888510180ad5dbb7cd3e2a4cb2d925c90b0dd8bc",
+          "sha256_ultra": "c71f5f70b53dbaa4251c4ef0365b25d9d2c09457a9a5b8bf7b7b72e9a7d32620",
+          "frames": 48,
+          "cell_size": 128,
+          "minimum_clear_pixels": 5,
+          "alpha_mass_ratio": 0.9995,
+          "median_center_shift_pixels": 0.022
+        },
+        "oxyfluoride-accent.png": {
+          "sha256_before": "b82e2380c63eacf558881a66ef2c858b11c40e753269669d45aaa876fbe7b849",
+          "sha256_ultra": "37be624a2a1cc7b487641be44dabd54cea86ba87b9d99f8f33fc69e6a821553b",
+          "frames": 84,
+          "cell_size": 128,
+          "minimum_clear_pixels": 23,
+          "alpha_mass_ratio": 1.0007,
+          "median_center_shift_pixels": 0.016
+        }
+      }
+    },
+    "neutron": {
+      "render": {
+        "gpu": "NVIDIA GeForce GTX 1080",
+        "samples": 4096,
+        "min_samples": 128,
+        "threshold": 0.003000000026077032,
+        "native_sha256": "8ccf217f0498a588b025848c27879b163e112bb13d6db56e5f3b0da29d0571c2",
+        "native_cache": "native",
+        "roles": {
+          "attached": 144,
+          "free": 35,
+          "free2": 37,
+          "free3": 33
+        },
+        "quality": "ultra",
+        "tile": 256,
+        "particles": 1024
+      },
+      "sheets": {
+        "neutron-primary.png": {
+          "sha256_before": "0138208b9d3f91602ebb46ef9abf13c942b55d6d30dfe2d9f03a9d3aaf161285",
+          "sha256_ultra": "e4a693afbf9a6719d469631c39eb3736a4cbf6cab586b3d91f04844578cd3ede",
+          "frames": 144,
+          "cell_size": 128,
+          "minimum_clear_pixels": 39,
+          "alpha_mass_ratio": 0.9999,
+          "median_center_shift_pixels": 0.013
+        },
+        "neutron-release-1.png": {
+          "sha256_before": "745a1fa89607d1ea29046be1046af98bb031a46ec391225681c1fc0aad7678f0",
+          "sha256_ultra": "ae226b8cc3e3dbbb8a5ad004fd1073ada848804ba90d4bbbaa3546fe4c25a335",
+          "frames": 35,
+          "cell_size": 128,
+          "minimum_clear_pixels": 33,
+          "alpha_mass_ratio": 1.0,
+          "median_center_shift_pixels": 0.021
+        },
+        "neutron-release-2.png": {
+          "sha256_before": "1c55d9de044d99e480ac8ad07ef97076e52be3af87d6fa987ca0574ed9de0df8",
+          "sha256_ultra": "ebe34a870f46749c1eb121e833adba405627f79de5975949514e433348554644",
+          "frames": 37,
+          "cell_size": 128,
+          "minimum_clear_pixels": 29,
+          "alpha_mass_ratio": 0.9997,
+          "median_center_shift_pixels": 0.023
+        },
+        "neutron-release-3.png": {
+          "sha256_before": "6e8c95e97204d07eb9a364177ab5fd8ea779fa03f0f53fc3a4513fefbce2c08c",
+          "sha256_ultra": "8ae45c4d7af30ff9dbcb7453807f4133a8d51c08cff4ae9500b09eb3f5e7ebe7",
+          "frames": 33,
+          "cell_size": 128,
+          "minimum_clear_pixels": 33,
+          "alpha_mass_ratio": 1.0004,
+          "median_center_shift_pixels": 0.018
+        },
+        "neutron-accent.png": {
+          "sha256_before": "c4848893b171efad9cb41eae0be87a670b0c30282d15dad6977d6dd92775f4f5",
+          "sha256_ultra": "0a41be69c81fc33a5523258889d988f7d32c92f04b2fa2b4fa6c7d6a10b195e5",
+          "frames": 180,
+          "cell_size": 128,
+          "minimum_clear_pixels": 39,
+          "alpha_mass_ratio": 0.9811,
+          "median_center_shift_pixels": 0.021
+        }
+      }
+    },
+    "morphium": {
+      "render": {
+        "gpu": "NVIDIA GeForce GTX 1080",
+        "samples": 4096,
+        "min_samples": 128,
+        "threshold": 0.003000000026077032,
+        "native_sha256": "00c7f2df158ae8d5ec4084ba7de80f2b66174e4cd8e9b2a2f01fb8e43d1af279",
+        "native_cache": "native",
+        "roles": {
+          "attached": 144
+        },
+        "quality": "ultra",
+        "tile": 256,
+        "particles": 1024
+      },
+      "sheets": {
+        "morphium-primary.png": {
+          "sha256_before": "061d4a32dad5e4f82a45783c91850e1a8a708a63d8a612d0271c28f6395e2e7d",
+          "sha256_ultra": "4d9eb78e8c35aa0777194e69cefbb38eeb4210009ab6eedd02c31dde20b12744",
+          "frames": 144,
+          "cell_size": 128,
+          "minimum_clear_pixels": 25,
+          "alpha_mass_ratio": 1.0001,
+          "median_center_shift_pixels": 0.01
+        },
+        "morphium-accent.png": {
+          "sha256_before": "e7315d89fd21c57b7d1dd58ccb462c92b87bb7fe41bfd55d46c2bd517c46466f",
+          "sha256_ultra": "0b6560d6a175c695956aa7d8fbf0594db2dbedf66a54870fec7deec1de6b4ce4",
+          "frames": 180,
+          "cell_size": 128,
+          "minimum_clear_pixels": 31,
+          "alpha_mass_ratio": 0.9967,
+          "median_center_shift_pixels": 0.026
+        }
+      }
+    },
+    "hexafluoride": {
+      "render": {
+        "gpu": "NVIDIA GeForce GTX 1080",
+        "samples": 4096,
+        "min_samples": 128,
+        "threshold": 0.003000000026077032,
+        "native_sha256": "4219f8fbcc07b9fad16c1d333230c6a9302813eaa743b418039f9ccbf444bb69",
+        "native_cache": "native",
+        "roles": {
+          "attached": 252,
+          "free": 46,
+          "free2": 50,
+          "free3": 48,
+          "free4": 55
+        },
+        "quality": "ultra",
+        "tile": 256,
+        "particles": 2048,
+        "underlying_eddy_sha256": "9ec730b10d855b124111dda44470d62a10b5f623b727dc759432734d78631959",
+        "retained_eddy_particles": 384
+      },
+      "sheets": {
+        "hexafluoride-primary.png": {
+          "sha256_before": "3632c0f655255a13f7198c11298c58d943a1e0f69d431a3a4a5216535ed260b1",
+          "sha256_ultra": "8fd0794217799f9410c6204cda10602f1b11f297f5724a6c870e50db462f98f9",
+          "frames": 252,
+          "cell_size": 128,
+          "minimum_clear_pixels": 17,
+          "alpha_mass_ratio": 1.0,
+          "median_center_shift_pixels": 0.013
+        },
+        "hexafluoride-release-1.png": {
+          "sha256_before": "829399993be91865d8b62445c561fb7d33bbc94d56ba277539d32a43162a5743",
+          "sha256_ultra": "6dc465ca9973c629d8e674c3b6a66a5276040d853e48a8152b6d1280380a7d7e",
+          "frames": 46,
+          "cell_size": 128,
+          "minimum_clear_pixels": 13,
+          "alpha_mass_ratio": 1.0,
+          "median_center_shift_pixels": 0.014
+        },
+        "hexafluoride-release-2.png": {
+          "sha256_before": "a2d59adefd66486b113829eb75f4db76efbf2e129781fdf2d30a1b337835b127",
+          "sha256_ultra": "473022fa0b742ed02d1ba58334fc5bc9741cf3d4fbcdf7cced2e51151bd4ad48",
+          "frames": 50,
+          "cell_size": 128,
+          "minimum_clear_pixels": 18,
+          "alpha_mass_ratio": 0.9997,
+          "median_center_shift_pixels": 0.014
+        },
+        "hexafluoride-release-3.png": {
+          "sha256_before": "11b7d41bf34115dedcb5bb378228414c8f2f1d08bb3c18c17a5e0d797e416162",
+          "sha256_ultra": "eac14f82a106f36cc3ddc01ced4e811cc01c789ffd6dfec6e2bd97cb09638d8e",
+          "frames": 48,
+          "cell_size": 128,
+          "minimum_clear_pixels": 29,
+          "alpha_mass_ratio": 0.9997,
+          "median_center_shift_pixels": 0.017
+        },
+        "hexafluoride-release-4.png": {
+          "sha256_before": "f55ba65161651853dfd15b38821a4ebeacbba360eec23659dbba49d4306d7e6c",
+          "sha256_ultra": "5ea34650f4b1611e5e0e113a6cc11db3250ab05bd318b3c5144b856f7ce9de8d",
+          "frames": 55,
+          "cell_size": 128,
+          "minimum_clear_pixels": 6,
+          "alpha_mass_ratio": 1.0003,
+          "median_center_shift_pixels": 0.026
+        },
+        "hexafluoride-accent.png": {
+          "sha256_before": "cb19c7b330ac9ecd0545e0875ed91deb686b82de4561ff9037259958cb45e015",
+          "sha256_ultra": "dce3aa4919532e7c8ee20bbef966015256b99c359cee01d7abad6edbf10746be",
+          "frames": 120,
+          "cell_size": 128,
+          "minimum_clear_pixels": 26,
+          "alpha_mass_ratio": 0.9972,
+          "median_center_shift_pixels": 0.085
+        }
+      }
+    },
+    "compound": {
+      "render": {
+        "gpu": "NVIDIA GeForce GTX 1080",
+        "samples": 4096,
+        "min_samples": 128,
+        "threshold": 0.003000000026077032,
+        "native_sha256": "2511b4e737d0ef6133fbbe99f4e4de56ad937d9406a7666358f50acd362011e9",
+        "native_cache": "native",
+        "roles": {
+          "attached": 240,
+          "free": 23,
+          "free2": 27,
+          "free3": 23,
+          "free4": 18,
+          "free5": 29,
+          "free6": 28,
+          "free7": 19,
+          "free8": 27,
+          "free9": 31,
+          "free10": 20,
+          "free11": 24
+        },
+        "quality": "ultra",
+        "tile": 256,
+        "particles": 23616,
+        "release_size": 192
+      },
+      "sheets": {
+        "compound-primary.png": {
+          "sha256_before": "c71eb6ae86831f4787346845154ddf466360ff6fe40e396004ad7a9982e5f6b1",
+          "sha256_ultra": "8d80f1526713fe0a9811717dcda67a5a4d544bdf465b301f16407a0f1a3ca056",
+          "frames": 240,
+          "cell_size": 128,
+          "minimum_clear_pixels": 39,
+          "alpha_mass_ratio": 1.0002,
+          "median_center_shift_pixels": 0.006
+        },
+        "compound-release-1.png": {
+          "sha256_before": "21b50b2f23d29fa0ec827998a2367e512cbb302d05c3a7e04f77cf3af3897515",
+          "sha256_ultra": "cafab7c72420c1eb4bc5e629bdf6e03d72d5559b122100b7886ed1f87e838ce1",
+          "frames": 23,
+          "cell_size": 192,
+          "minimum_clear_pixels": 22,
+          "alpha_mass_ratio": 0.9999,
+          "median_center_shift_pixels": 0.012
+        },
+        "compound-release-2.png": {
+          "sha256_before": "bdf2e7c2c31e4bdc1ea53a894244ff10631489fb9524d7b8fbdf23ad03e8adc7",
+          "sha256_ultra": "c41c8cb56020ffc39d31925ff2bf584b83ff6524c69728e7e3555a2789b0c0b4",
+          "frames": 27,
+          "cell_size": 192,
+          "minimum_clear_pixels": 26,
+          "alpha_mass_ratio": 1.0001,
+          "median_center_shift_pixels": 0.01
+        },
+        "compound-release-3.png": {
+          "sha256_before": "1f2454b8c29c8561f63df512881158e0c4e76229faf079ce9a6d068a1c809a0e",
+          "sha256_ultra": "8f56666691ea476385ce60014981f736effe9af6d1ade661d361dcd23c220220",
+          "frames": 23,
+          "cell_size": 192,
+          "minimum_clear_pixels": 28,
+          "alpha_mass_ratio": 0.9999,
+          "median_center_shift_pixels": 0.017
+        },
+        "compound-release-4.png": {
+          "sha256_before": "4819f69408466b24c1f5d4d4c6fbbe1200922a0a061f8fcc0d7f5f98bd26da4e",
+          "sha256_ultra": "adff14a8e87f616889fc86dc1f8ab5eb34445fe036984f2f45b9c7c61b516b5f",
+          "frames": 18,
+          "cell_size": 192,
+          "minimum_clear_pixels": 32,
+          "alpha_mass_ratio": 1.0002,
+          "median_center_shift_pixels": 0.007
+        },
+        "compound-release-5.png": {
+          "sha256_before": "45a06c16bf22edd59c75c37c0f0f3fe276b1d34f60f329307844ad73ce91f0d3",
+          "sha256_ultra": "e9690b59e543c2ccc8b3883d61a63dd99fc984478c7515ef7478c949aa36f5a3",
+          "frames": 29,
+          "cell_size": 192,
+          "minimum_clear_pixels": 33,
+          "alpha_mass_ratio": 1.0,
+          "median_center_shift_pixels": 0.011
+        },
+        "compound-release-6.png": {
+          "sha256_before": "d04523390eec3e5891dc48078e7544c7d3d69640317f83c2cd989e1302434138",
+          "sha256_ultra": "0100e8d3a664fa1e314ee65e9442afaf566e624c45ef09e88fb4ca4f9a6b67f4",
+          "frames": 28,
+          "cell_size": 192,
+          "minimum_clear_pixels": 17,
+          "alpha_mass_ratio": 1.0001,
+          "median_center_shift_pixels": 0.013
+        },
+        "compound-release-7.png": {
+          "sha256_before": "af4b5627a1e745c698f1f37f8a646849bad4e33f2b0d28a3de75396c7d4861d8",
+          "sha256_ultra": "c183f765cd52207b6dfab52ac4d6e6165472aa2b97fb9d97acac629eec32d749",
+          "frames": 19,
+          "cell_size": 192,
+          "minimum_clear_pixels": 29,
+          "alpha_mass_ratio": 0.9999,
+          "median_center_shift_pixels": 0.008
+        },
+        "compound-release-8.png": {
+          "sha256_before": "28dcd06ad1fa5c991a809af7dd316ed2d2c47944cbac4be3478e2ae80733a375",
+          "sha256_ultra": "359ff8f12bc54ef221380b6b28ac1fa5f3de82312b69e6ec04553f96a0e96f52",
+          "frames": 27,
+          "cell_size": 192,
+          "minimum_clear_pixels": 32,
+          "alpha_mass_ratio": 1.0,
+          "median_center_shift_pixels": 0.008
+        },
+        "compound-release-9.png": {
+          "sha256_before": "fbb9f7907f9a293c4faa3d7181e94ab987f423317572fbf63170c1680caf1b51",
+          "sha256_ultra": "0acfdcffb72c3f9bbf7cfaef4c54defab0765ec5c93cc5f30b9452a918be3a20",
+          "frames": 31,
+          "cell_size": 192,
+          "minimum_clear_pixels": 5,
+          "alpha_mass_ratio": 0.9999,
+          "median_center_shift_pixels": 0.017
+        },
+        "compound-release-10.png": {
+          "sha256_before": "e8dc4b0c7dea552ed30ba09eb0c61c0af741fa44867905a5c4049c59e6c8adbe",
+          "sha256_ultra": "d493db771ed691acd25eb2b1de73ffcacbd8f64c5bc474f7fad523e0d2df4ef1",
+          "frames": 20,
+          "cell_size": 192,
+          "minimum_clear_pixels": 26,
+          "alpha_mass_ratio": 0.9999,
+          "median_center_shift_pixels": 0.016
+        },
+        "compound-release-11.png": {
+          "sha256_before": "e3c887030ef5920fe1db8842e9a568c7db7fb436e3cdb4d1416732531a195883",
+          "sha256_ultra": "9b6a45889be673042917ba01696a22f2b056474ffeb83b3ec52f4049ff477b10",
+          "frames": 24,
+          "cell_size": 192,
+          "minimum_clear_pixels": 26,
+          "alpha_mass_ratio": 1.0001,
+          "median_center_shift_pixels": 0.008
+        },
+        "compound-accent.png": {
+          "sha256_before": "7dfbd0fdc225307022dfa8ede7f3014ad574db9cd00e633f4412ef04ef5fbfcc",
+          "sha256_ultra": "36d58f26d1f1d5b0a71a7916ff5664e4f5bf5a3a8323c1ef85addf8a151b50e0",
+          "frames": 102,
+          "cell_size": 128,
+          "minimum_clear_pixels": 45,
+          "alpha_mass_ratio": 0.996,
+          "median_center_shift_pixels": 0.019
+        }
+      }
+    }
+  },
+  "shipping_inventory": {
+    "graphics/bullet-visuals/compound-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "ce7e5704d2b01514590f024f5b726b90bf09a68a02990949f493526f2e945d60"
+    },
+    "graphics/bullet-visuals/compound-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "3c455940b92fc6984df9a77e384f2975171867e9192b7886d85255ed630bfd11"
+    },
+    "graphics/bullet-visuals/compound-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "9556190a4c3fa2ea1421368840441b8388bf15f8203ea8e507d2ce350d3e64f3"
+    },
+    "graphics/bullet-visuals/compound-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "5a12e967c1531c9d91ab4dd57500e396f2b8cd26d314fb63130ff08506e2194d"
+    },
+    "graphics/bullet-visuals/compound-residue-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "fe100c4a5e56c658acd3c91ad5c0f9be81ff50e5ba3b074bd19465da911e8093"
+    },
+    "graphics/bullet-visuals/compound-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "f6352848bd6d4d9833efb812fd956627eb38a4ffdccedf85fd378e2cb24b6be0"
+    },
+    "graphics/bullet-visuals/compound-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "ed5c75d9e237978658949a7dff7c8d125f341986115de0ff8a6bbba39158c2cf"
+    },
+    "graphics/bullet-visuals/corrosive-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "88a1f9821159b6d7aa51effa653b93705330e7e2d5e5e1e06468f4143095e4a3"
+    },
+    "graphics/bullet-visuals/corrosive-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "0cd53f2fb6c4a4d181d24d4b97db15324c5b0244c15ad4fe15001ca7e249e73d"
+    },
+    "graphics/bullet-visuals/corrosive-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "37654bac6ba03c032a1dfa42ea0caeda9a71e557620b7d5041336376982d3ee7"
+    },
+    "graphics/bullet-visuals/corrosive-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "a48eca50eb95e4dac4316c60e295ce74542d7821e93881defd1579637b9caa8b"
+    },
+    "graphics/bullet-visuals/corrosive-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "f845dacf47f55cf5d4b497f6729ed7f6406fae54eed9ff3eb36118d49c23c4f4"
+    },
+    "graphics/bullet-visuals/corrosive-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "7a458f322151bd9bcc619805c955d0988b1eb20021af37acdfe4cee752f6b96b"
+    },
+    "graphics/bullet-visuals/corrosive-residue-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "406d2eace473b0279a988d75c7c0d253be4d2693135c986a9d9400d79b88e7d9"
+    },
+    "graphics/bullet-visuals/cryo-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "f88e96e7fe1362f3200da2d1de038a3d2d9ff696c08c91a812adecfc18ae1beb"
+    },
+    "graphics/bullet-visuals/cryo-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "e09b1c4c320df5025ea78d89fbb649087e2b297198bb68367b81817a1a0b3475"
+    },
+    "graphics/bullet-visuals/cryo-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "40963a3901cfcace3c90997715b94d6a572846ed76a818c7df04672a9b3a1eee"
+    },
+    "graphics/bullet-visuals/cryo-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "dc10ea44318a08810787db4ee475d1b03dcbeb9ec72d80d4b376fcc89539b236"
+    },
+    "graphics/bullet-visuals/cryo-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "8bec4dae87edd602a504aada54b94d69d17fcb5a374e2325150033abf2198b38"
+    },
+    "graphics/bullet-visuals/cryo-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "0d1ace9211e7e4a93103775cb8d156201079f496dcc327ed1ccdba4ed89ccd74"
+    },
+    "graphics/bullet-visuals/cryo-residue-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "c9275f10cfd7232420f7b4139a9a70ea9879ac8a12614c1fa84c39e42b20ecd3"
+    },
+    "graphics/bullet-visuals/oxyfluoride-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "26c1bd40ea158b08328ed1955ebc831d32c431b5bc1979bc7a36073cddd850b2"
+    },
+    "graphics/bullet-visuals/oxyfluoride-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "93db8e33631db6e234aed24a807c948e7665d765aeb0b73312dd5e85b5495b9c"
+    },
+    "graphics/bullet-visuals/oxyfluoride-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "fc38a044bfedf7f35983a70e90a58b07f44374fab05fd60d75e0347d4e2fede6"
+    },
+    "graphics/bullet-visuals/oxyfluoride-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "8c7c64284f9dd0dfbbb523fa33119d049e5d816c39378409f8e0288590d92a95"
+    },
+    "graphics/bullet-visuals/oxyfluoride-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "1f513c3bb03fd6b280c75f58a5c4503f180bb4ea99c62d7e4bfa838a705f6b5d"
+    },
+    "graphics/bullet-visuals/oxyfluoride-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "a4e6c2b9590f03bb21b996697e3e4e2755af707b5dd3086eda069bdbcd122aec"
+    },
+    "graphics/bullet-visuals/oxyfluoride-residue-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "08fd82cfa7ea7a53316dda47418c740a7079a8d8606d72c4cfc5dabeaa0bd744"
+    },
+    "graphics/bullet-visuals/morphium-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "c466f95bdf506367afb29cf322a769b3affff6ae99598893c29f2e0bbbf6d235"
+    },
+    "graphics/bullet-visuals/morphium-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "5c7db795d180351ab6da5dcf84e3f051d169f1020594a9819881945c9cee4078"
+    },
+    "graphics/bullet-visuals/morphium-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "5874e7b5b2fe2ec70b33018d433dcc18487e3f918db0ad1af723e61faaba80e8"
+    },
+    "graphics/bullet-visuals/morphium-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "9ac656745d5eea24cf61b590f2da4742fedfd376772b7cabad7a93b9ac3b20a7"
+    },
+    "graphics/bullet-visuals/morphium-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "ba2dc4f939759c1c5255b62572875a9725f8b6508c6fcfb6ea8d7c73fba8920b"
+    },
+    "graphics/bullet-visuals/morphium-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "61b6c799769077bda478dfca3f8d8785a106d3a3880700444169abec985c6e6d"
+    },
+    "graphics/bullet-visuals/morphium-residue-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "6cfe9a3d300062620c36250d2e9fc8d4f06ea52a6380c89f516482c27a3f0a55"
+    },
+    "graphics/bullet-visuals/hexafluoride-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "56720a9059c8c049b46bd51eae90371c1eecd2df18046b0f307ac0b6bd86159f"
+    },
+    "graphics/bullet-visuals/hexafluoride-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "3f71dcb34cceea293818b7f1c3c9ec04efbb0c29b4f88abb730fa0e1ed5e966f"
+    },
+    "graphics/bullet-visuals/hexafluoride-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "eaacb7bf7ee1232eca7b3956815320bec9009efaf58f00c395b16ca749dadb07"
+    },
+    "graphics/bullet-visuals/hexafluoride-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "3c904ab57284667b1286a00380014c696a6a4aae8cadc3349f986680980fb2c7"
+    },
+    "graphics/bullet-visuals/hexafluoride-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "1602a34e0796b7c82d26dc4a7e7503add87ab751d5331769ce0d1481f1ddf35f"
+    },
+    "graphics/bullet-visuals/hexafluoride-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "2ba3e1920fb09ae4f3d21c99f317f3de2ef6bbdebf6ede9fea159f1851852509"
+    },
+    "graphics/bullet-visuals/hexafluoride-residue-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "3ee819620feb8d763ce236558798091132b9a9614863396985514845eb3980d1"
+    },
+    "graphics/bullet-visuals/arc-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "ae5b71ee5982c087e3c0a44c53e7d87388b59fa3eb24c934a94ce0d08627d49e"
+    },
+    "graphics/bullet-visuals/arc-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "c1e23babe814894b1ea8a52765aa767a785c697892042f407608914b2c2c0dcc"
+    },
+    "graphics/bullet-visuals/arc-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "b3f30f4e80be1faf063e23280d81629f23539bf5d6636b94d3a58806d2871443"
+    },
+    "graphics/bullet-visuals/arc-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "8e83d05c2a724bb892d9ff032e4f2702629815f943abae6130a336240db5d3a4"
+    },
+    "graphics/bullet-visuals/arc-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "dad9d6b8966219ae378da46fb5b8b719ef394e6d7122be0dbc68098f1871f36c"
+    },
+    "graphics/bullet-visuals/arc-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "5709fbde0b6f7a18b5e15fca29c5eccca79a25788d2205ad5483d6dd9960e5b4"
+    },
+    "graphics/bullet-visuals/arc-residue-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "e79ef73fccb05a5f2f33b2be4df08b77effdaadb279b127f63900bf77ead3d27"
+    },
+    "graphics/bullet-visuals/neutron-body-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "582df632407621a95fffc91aa1c24de89bcec6dcd26403e2b610d242f634a179"
+    },
+    "graphics/bullet-visuals/neutron-body-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "4c8a63dbdae79029afad472547a21a902e194484d00789e6e495a4c497e920ff"
+    },
+    "graphics/bullet-visuals/neutron-flight-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "81085d83df94c149c18d5f976989593c14e876020bac5b668db64eadda9b2039"
+    },
+    "graphics/bullet-visuals/neutron-flight-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "4dbc706b4aaff37a57cfe0fd94108825d016621dd641076928273b1d96f8d397"
+    },
+    "graphics/bullet-visuals/neutron-tracer-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "38f06a631b65f51aa02f8b4b80f9c66f374f94ad8475c95ef3f743d4a478034a"
+    },
+    "graphics/bullet-visuals/neutron-tracer-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "74dbb50abf00770e9296f78d1cf3970951d9685a8abb3b9a870bc24d30cb848b"
+    },
+    "graphics/bullet-visuals/neutron-residue-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-visuals/nexus-vivid-r1/flight/packed/manifest.json",
+      "sha256": "3fdedc5f37af2428cc3a453d9492d51013f00b8ed6c678897dccde2a99474518"
+    },
+    "graphics/bullet-impacts/corrosive-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "f7e97c046ddb9569c17872185e40bd6c80cc562e043a554ffbbc5d64d3598d74"
+    },
+    "graphics/bullet-impacts/corrosive-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "e369eeabf9f117699ca371ce50179af527588b37ad07878a68e0f9deeb2a2f69"
+    },
+    "graphics/bullet-impacts/corrosive-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "ee160ec3be9596082935b3057934b2d6817929c350c832314b95896b1749157b"
+    },
+    "graphics/bullet-impacts/corrosive-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "867d57b1e7f2f9f59eec522c62593c3426908ad410f6452f4e588b3fd17cd350"
+    },
+    "graphics/bullet-impacts/corrosive-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "a437e88d51dedd00f4f9b8b2900f6f58ce8f3973e9ac008ae9b9eeb8a0e01a86"
+    },
+    "graphics/bullet-impacts/corrosive-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "3a7d9854d41e4e5e5dd7922a51b80bca3951ff1de0d865aeedc81463bbf6f12b"
+    },
+    "graphics/bullet-impacts/corrosive-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "7679a0ec774b649e2f00912b46933307f606ab92e160421eca39f79d5839d531"
+    },
+    "graphics/bullet-impacts/corrosive-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "7941c369b0781bba0855c9749434c842695c39365c44bb9e3d481282032c2433"
+    },
+    "graphics/bullet-impacts/morphium-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "1eba799410181f9e6710e31c5b277e0024e5848336830a16e0ead7a863b90642"
+    },
+    "graphics/bullet-impacts/morphium-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "67ce8f4670fe98a12d649a6b68084efa3ace2cf3c006b4ade151f5c00592ece0"
+    },
+    "graphics/bullet-impacts/morphium-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "3f84afc50f92c3b5331c890113463dd8e31308dbf6c0999439090c9d3c2dea84"
+    },
+    "graphics/bullet-impacts/morphium-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "20778dcc9cdddd5652c230df6430198c08d501964c307d9cf52b5781b216b88a"
+    },
+    "graphics/bullet-impacts/morphium-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "e09bd1df877e7d7e7ea2f96a5c03b6dc0a98124568e04511b2dbf9ac78a96760"
+    },
+    "graphics/bullet-impacts/morphium-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "d7707faf74e8e5f9bd34c9d40dfb5f06e50d82d4520cb0d3f88c3c086482952f"
+    },
+    "graphics/bullet-impacts/morphium-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "bf0858ecfb6f15333b34f2698bb96495f622202c18c27bfeca81d7fd6029aa5d"
+    },
+    "graphics/bullet-impacts/morphium-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "ac7814d73c010b957cf8b185aff31f2249c8881b4e8c30e684610d97971dde96"
+    },
+    "graphics/bullet-impacts/compound-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "22ad064998fd558b236fd2488f6b162aaa87df05f6b71af2ecc8b61d87ae7d2d"
+    },
+    "graphics/bullet-impacts/compound-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "5e1a9afe64292f339fddc683701a05d638b39b177c72a5a3c98d43f0088d7840"
+    },
+    "graphics/bullet-impacts/compound-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "d2de4a45f3ce2dce63a16fe0b438c8285bc13acb592aebd1b711fdfa91bf6735"
+    },
+    "graphics/bullet-impacts/compound-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "0714b054f1e55dda6eba5257cb4124c235a8f3ffb6c1c56355934cd8e580216d"
+    },
+    "graphics/bullet-impacts/compound-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "ca46eda3228e459fa651262b75a86b7aeb7aad963581afb611d804ceee91623c"
+    },
+    "graphics/bullet-impacts/compound-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "4d9d05a4755bf7fb23456070dc82bd14605e3a0554d96fecdbb60e4f40830141"
+    },
+    "graphics/bullet-impacts/compound-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "1df3102a4e66adbe845b4368175165fa718dc243272cf668cfe0937cf439978f"
+    },
+    "graphics/bullet-impacts/compound-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "ed9b6c26b70fbbe31ab928a27208caf0b591972789fff9ef0da62ccdf53b6689"
+    },
+    "graphics/bullet-impacts/cryo-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "132c5f956950a03c29eedd5c5421211aaa9af95b4a509f7e2982209979720bb9"
+    },
+    "graphics/bullet-impacts/cryo-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "d479c5f3de60020e2907c6c30beba75fdca26b894c6f2b21d7a4e8322b8f135d"
+    },
+    "graphics/bullet-impacts/cryo-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "7ee7e5844097246f7b8332374aad9e6c736e3152fc3c9f4e0c11fbbcf1fb3651"
+    },
+    "graphics/bullet-impacts/cryo-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "ed974627d2a98c151258e7171d1e7da57a7b292963266839444218a70c10d07c"
+    },
+    "graphics/bullet-impacts/cryo-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "975ceed5e92e6d2fcdeed43311d75c84c62c1bd647f769bab202468ca994a804"
+    },
+    "graphics/bullet-impacts/cryo-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "8d1a12cd896143828a69ec9a89276d040ca475ab0e5a68333d97e270e467282b"
+    },
+    "graphics/bullet-impacts/cryo-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "e5e535220659d16268d5932e0cb8ef69820b1eb72799e084ab55bf9fe09a3d11"
+    },
+    "graphics/bullet-impacts/cryo-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "90de4c0a5352820e39cb81fd3577b5a10032de0e9f70c2506fd289b748d851fa"
+    },
+    "graphics/bullet-impacts/oxyfluoride-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "8ed1a091a8f3b19d7ed5047082d8b3aee8c1b3a9de5b6f1cc19263e0d475b5ce"
+    },
+    "graphics/bullet-impacts/oxyfluoride-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "43f967c4bdfff3647f38278c90b8af62f37e8d46ebca77fdc53e10646bac343d"
+    },
+    "graphics/bullet-impacts/oxyfluoride-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "2ed53cbf2b8ddaa86e88750b036d1b34f8c41065fd194c47104241dab482796c"
+    },
+    "graphics/bullet-impacts/oxyfluoride-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "f94166964332e41dd6ba0c50c3fbceb8f3aea25d60fc1a6ffb4f1c2b0b05752b"
+    },
+    "graphics/bullet-impacts/oxyfluoride-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "cd29aaef12226e68409ae974ed2569c955786d35fa71fb603c97d805b35aff03"
+    },
+    "graphics/bullet-impacts/oxyfluoride-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "b067450ca5e8602b7fb4a013dd46b1afae4faf35c5aedafbe8ace04a4ed40aad"
+    },
+    "graphics/bullet-impacts/oxyfluoride-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "02f315d5df53017caa40e0556e19705681503fd7a088931562d44409f3cf7c4c"
+    },
+    "graphics/bullet-impacts/oxyfluoride-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "cb7bc7cf2ccb38cd0f92ae8bbbbaac21549b69f0659a747730a3e91900d8ea91"
+    },
+    "graphics/bullet-impacts/hexafluoride-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "db30a447861dcd19a5f000361e9bbb3f6cae768fac49ebf36f4d2867974615ff"
+    },
+    "graphics/bullet-impacts/hexafluoride-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "71d5fe3103ecd287d71b7d8f77c931908108074c3dc0a51c1c538f0231f37faa"
+    },
+    "graphics/bullet-impacts/hexafluoride-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "b1454425633685a5ed53fe31e46ce7e9459b52e8dd90584e315cc45d22a9ceb6"
+    },
+    "graphics/bullet-impacts/hexafluoride-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "6bdb91edb48c25d5eb2cb4163236a63897b8925209948484608c81be8e99be91"
+    },
+    "graphics/bullet-impacts/hexafluoride-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "4fd72574645742fd070427c47a6871855052b15ba08ea2602f16c9beef108f31"
+    },
+    "graphics/bullet-impacts/hexafluoride-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "c55a653d8dff2f9bfdbcdcbeff94a1559ea1bd59b4e96cdf222220663d652053"
+    },
+    "graphics/bullet-impacts/hexafluoride-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "1ccc63861c3ffe03fbb500a712a7af7bf7efb47633d93a1cb0e55ba53e8aa81e"
+    },
+    "graphics/bullet-impacts/hexafluoride-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "4717ed76226e8c406ff88d9cbe29c8f33a948570ef4d2787a0bf2edca1431235"
+    },
+    "graphics/bullet-impacts/arc-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "768d185bfc017c29cb98444089fcd69ac14b3cc3eed3e2778a8fd42e2fcf8ec0"
+    },
+    "graphics/bullet-impacts/arc-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "c9b8407e7e6719476ffd3035df1a871ffadf87677b6e39c501297dd35bccb313"
+    },
+    "graphics/bullet-impacts/arc-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "e29536fb1cf431082ebd1765150c61444322927724f59c07b8abf0817ec2e977"
+    },
+    "graphics/bullet-impacts/arc-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "708f96799a29125a2a303465e66e90848aed86bfc592120c87717ef7b2515e69"
+    },
+    "graphics/bullet-impacts/arc-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "3341b587c301ee6928fc1304f8d0cb8727f147b9f6c9d97284f265cfdd1f40da"
+    },
+    "graphics/bullet-impacts/arc-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "9281147957d8e9850902f800d6ac57fcc6dfdeb29e0aeb61f46b15b3d72152f6"
+    },
+    "graphics/bullet-impacts/arc-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "efd70fc1fcf2752a58049189b3bc373327ab355ca9a8b2dbef47680e6de1d2e2"
+    },
+    "graphics/bullet-impacts/arc-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "86e59a5b690e0e48d73252d3f08ed9b4e639b96aa63cd0a530117ae2f193cc29"
+    },
+    "graphics/bullet-impacts/neutron-lean-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "c04cf539f642ad664f0bf631c0a22a75bc7892aa087d9dcafe6857b9039994cd"
+    },
+    "graphics/bullet-impacts/neutron-lean-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "7986900abf887b382baefa9456ccce5da046ba31f24b3fabcd7872bf7e0b71d5"
+    },
+    "graphics/bullet-impacts/neutron-lean-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "975e5b16991a1e6da1d7384acb499981a46ac33f3de6ef271a160d53c4bfa48f"
+    },
+    "graphics/bullet-impacts/neutron-lean-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "8f7116aa55c8c65d86c50ef1a1e2b0f56b8dd319e6cfd2e0ff1c9bd4fc6eb0b6"
+    },
+    "graphics/bullet-impacts/neutron-standard-a-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "06172c3f9208ff6690db0632766e09cbc788a0f4b52c231d1eacac0fc841ac7e"
+    },
+    "graphics/bullet-impacts/neutron-standard-a-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "cc8537e0dd65f4eed6552f6dfc67eb40027ef598b5d83148612c4c8432e91d94"
+    },
+    "graphics/bullet-impacts/neutron-standard-b-base.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "f047ad5d9958684865b6c3886ebc1be059f1ed484202850c7acd156b6f817eac"
+    },
+    "graphics/bullet-impacts/neutron-standard-b-glow.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-impacts/coherence-r1/impact/packed/manifest.json",
+      "sha256": "1c477551b748bfa0cd5ec7d783e4091df76ce3447e3b84e7bce5edfe33e12cdf"
+    },
+    "graphics/bullet-lingering/arc-accent.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/arc-relay/arc.json",
+      "sha256": "c9046dccf902fd8651fe331fdf771bcc6bc4cb30e7c3c8f6ef457fd0f3ae462b"
+    },
+    "graphics/bullet-lingering/arc-primary.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/november-arc-1024/arc-relay/arc.json",
+      "sha256": "1a2ce470537482d737791404273be45b17742d27a80093725c816ce35f4f4120"
+    },
+    "graphics/bullet-lingering/compound-accent.png": {
+      "quality": "ultra",
+      "sha256": "36d58f26d1f1d5b0a71a7916ff5664e4f5bf5a3a8323c1ef85addf8a151b50e0",
+      "previous_sha256": "7dfbd0fdc225307022dfa8ede7f3014ad574db9cd00e633f4412ef04ef5fbfcc"
+    },
+    "graphics/bullet-lingering/compound-primary.png": {
+      "quality": "ultra",
+      "sha256": "8d80f1526713fe0a9811717dcda67a5a4d544bdf465b301f16407a0f1a3ca056",
+      "previous_sha256": "c71eb6ae86831f4787346845154ddf466360ff6fe40e396004ad7a9982e5f6b1"
+    },
+    "graphics/bullet-lingering/compound-release-1.png": {
+      "quality": "ultra",
+      "sha256": "cafab7c72420c1eb4bc5e629bdf6e03d72d5559b122100b7886ed1f87e838ce1",
+      "previous_sha256": "21b50b2f23d29fa0ec827998a2367e512cbb302d05c3a7e04f77cf3af3897515"
+    },
+    "graphics/bullet-lingering/compound-release-10.png": {
+      "quality": "ultra",
+      "sha256": "d493db771ed691acd25eb2b1de73ffcacbd8f64c5bc474f7fad523e0d2df4ef1",
+      "previous_sha256": "e8dc4b0c7dea552ed30ba09eb0c61c0af741fa44867905a5c4049c59e6c8adbe"
+    },
+    "graphics/bullet-lingering/compound-release-11.png": {
+      "quality": "ultra",
+      "sha256": "9b6a45889be673042917ba01696a22f2b056474ffeb83b3ec52f4049ff477b10",
+      "previous_sha256": "e3c887030ef5920fe1db8842e9a568c7db7fb436e3cdb4d1416732531a195883"
+    },
+    "graphics/bullet-lingering/compound-release-2.png": {
+      "quality": "ultra",
+      "sha256": "c41c8cb56020ffc39d31925ff2bf584b83ff6524c69728e7e3555a2789b0c0b4",
+      "previous_sha256": "bdf2e7c2c31e4bdc1ea53a894244ff10631489fb9524d7b8fbdf23ad03e8adc7"
+    },
+    "graphics/bullet-lingering/compound-release-3.png": {
+      "quality": "ultra",
+      "sha256": "8f56666691ea476385ce60014981f736effe9af6d1ade661d361dcd23c220220",
+      "previous_sha256": "1f2454b8c29c8561f63df512881158e0c4e76229faf079ce9a6d068a1c809a0e"
+    },
+    "graphics/bullet-lingering/compound-release-4.png": {
+      "quality": "ultra",
+      "sha256": "adff14a8e87f616889fc86dc1f8ab5eb34445fe036984f2f45b9c7c61b516b5f",
+      "previous_sha256": "4819f69408466b24c1f5d4d4c6fbbe1200922a0a061f8fcc0d7f5f98bd26da4e"
+    },
+    "graphics/bullet-lingering/compound-release-5.png": {
+      "quality": "ultra",
+      "sha256": "e9690b59e543c2ccc8b3883d61a63dd99fc984478c7515ef7478c949aa36f5a3",
+      "previous_sha256": "45a06c16bf22edd59c75c37c0f0f3fe276b1d34f60f329307844ad73ce91f0d3"
+    },
+    "graphics/bullet-lingering/compound-release-6.png": {
+      "quality": "ultra",
+      "sha256": "0100e8d3a664fa1e314ee65e9442afaf566e624c45ef09e88fb4ca4f9a6b67f4",
+      "previous_sha256": "d04523390eec3e5891dc48078e7544c7d3d69640317f83c2cd989e1302434138"
+    },
+    "graphics/bullet-lingering/compound-release-7.png": {
+      "quality": "ultra",
+      "sha256": "c183f765cd52207b6dfab52ac4d6e6165472aa2b97fb9d97acac629eec32d749",
+      "previous_sha256": "af4b5627a1e745c698f1f37f8a646849bad4e33f2b0d28a3de75396c7d4861d8"
+    },
+    "graphics/bullet-lingering/compound-release-8.png": {
+      "quality": "ultra",
+      "sha256": "359ff8f12bc54ef221380b6b28ac1fa5f3de82312b69e6ec04553f96a0e96f52",
+      "previous_sha256": "28dcd06ad1fa5c991a809af7dd316ed2d2c47944cbac4be3478e2ae80733a375"
+    },
+    "graphics/bullet-lingering/compound-release-9.png": {
+      "quality": "ultra",
+      "sha256": "0acfdcffb72c3f9bbf7cfaef4c54defab0765ec5c93cc5f30b9452a918be3a20",
+      "previous_sha256": "fbb9f7907f9a293c4faa3d7181e94ab987f423317572fbf63170c1680caf1b51"
+    },
+    "graphics/bullet-lingering/corrosive-accent.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/corrosive.json",
+      "sha256": "23f1ccf13ffa0ebeb5cf89dd16beb7608fd9ab973407fc291623569043013ce5"
+    },
+    "graphics/bullet-lingering/corrosive-primary.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/corrosive.json",
+      "sha256": "319b4d1f94a2342a9debd3a1b415fbc4ac5102fe4162db995b6a17a61085a549"
+    },
+    "graphics/bullet-lingering/corrosive-release-1.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/corrosive.json",
+      "sha256": "7f1ad6df49694ab7ddc0db805eb39e96dfc22135aa4aebd3fcac03a9fe95f7e7"
+    },
+    "graphics/bullet-lingering/corrosive-release-2.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/corrosive.json",
+      "sha256": "e9158931966a7c215f582e4b4eb076d1b5c7e44ec3e052531f23db2e5a1ce246"
+    },
+    "graphics/bullet-lingering/corrosive-release-3.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/corrosive.json",
+      "sha256": "719b02e275358b611722b2ef9105ec110373aa2e2d01f70ce23807068178254c"
+    },
+    "graphics/bullet-lingering/corrosive-release-4.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/corrosive.json",
+      "sha256": "36779698a6200ed4f95c6ca3169b525144f23d50aa8de06b7615478db99439cc"
+    },
+    "graphics/bullet-lingering/cryo-accent.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/cryo.json",
+      "sha256": "677f3a75f18e5a271ad7ac128fd491330cd12c1088aee1aaaada83747eb92d37"
+    },
+    "graphics/bullet-lingering/cryo-primary.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/cryo.json",
+      "sha256": "d664eff4c2937ddc1fb6f9c2188643f915fa7ad10ec13473d36a6d3ad00530d9"
+    },
+    "graphics/bullet-lingering/cryo-release-1.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/cryo.json",
+      "sha256": "7e9e81bb5eec901496e76c153d5856a914f9e0bd11d631e542749747403a3784"
+    },
+    "graphics/bullet-lingering/cryo-release-2.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/cryo.json",
+      "sha256": "7729d04fa3bcfb24b8a2779c84ddd2cabcf17f457706cccf8df4f14b301dd10e"
+    },
+    "graphics/bullet-lingering/cryo-release-3.png": {
+      "quality": "ultra",
+      "receipt": "output/bullet-lingering/world-release/cryo.json",
+      "sha256": "1c3aeb51f2a698c9f73802e1eebd9d55d9d9e3a79e2b69f781482b4e6ed0d9f0"
+    },
+    "graphics/bullet-lingering/hexafluoride-accent.png": {
+      "quality": "ultra",
+      "sha256": "dce3aa4919532e7c8ee20bbef966015256b99c359cee01d7abad6edbf10746be",
+      "previous_sha256": "cb19c7b330ac9ecd0545e0875ed91deb686b82de4561ff9037259958cb45e015"
+    },
+    "graphics/bullet-lingering/hexafluoride-primary.png": {
+      "quality": "ultra",
+      "sha256": "8fd0794217799f9410c6204cda10602f1b11f297f5724a6c870e50db462f98f9",
+      "previous_sha256": "3632c0f655255a13f7198c11298c58d943a1e0f69d431a3a4a5216535ed260b1"
+    },
+    "graphics/bullet-lingering/hexafluoride-release-1.png": {
+      "quality": "ultra",
+      "sha256": "6dc465ca9973c629d8e674c3b6a66a5276040d853e48a8152b6d1280380a7d7e",
+      "previous_sha256": "829399993be91865d8b62445c561fb7d33bbc94d56ba277539d32a43162a5743"
+    },
+    "graphics/bullet-lingering/hexafluoride-release-2.png": {
+      "quality": "ultra",
+      "sha256": "473022fa0b742ed02d1ba58334fc5bc9741cf3d4fbcdf7cced2e51151bd4ad48",
+      "previous_sha256": "a2d59adefd66486b113829eb75f4db76efbf2e129781fdf2d30a1b337835b127"
+    },
+    "graphics/bullet-lingering/hexafluoride-release-3.png": {
+      "quality": "ultra",
+      "sha256": "eac14f82a106f36cc3ddc01ced4e811cc01c789ffd6dfec6e2bd97cb09638d8e",
+      "previous_sha256": "11b7d41bf34115dedcb5bb378228414c8f2f1d08bb3c18c17a5e0d797e416162"
+    },
+    "graphics/bullet-lingering/hexafluoride-release-4.png": {
+      "quality": "ultra",
+      "sha256": "5ea34650f4b1611e5e0e113a6cc11db3250ab05bd318b3c5144b856f7ce9de8d",
+      "previous_sha256": "f55ba65161651853dfd15b38821a4ebeacbba360eec23659dbba49d4306d7e6c"
+    },
+    "graphics/bullet-lingering/morphium-accent.png": {
+      "quality": "ultra",
+      "sha256": "0b6560d6a175c695956aa7d8fbf0594db2dbedf66a54870fec7deec1de6b4ce4",
+      "previous_sha256": "e7315d89fd21c57b7d1dd58ccb462c92b87bb7fe41bfd55d46c2bd517c46466f"
+    },
+    "graphics/bullet-lingering/morphium-primary.png": {
+      "quality": "ultra",
+      "sha256": "4d9eb78e8c35aa0777194e69cefbb38eeb4210009ab6eedd02c31dde20b12744",
+      "previous_sha256": "061d4a32dad5e4f82a45783c91850e1a8a708a63d8a612d0271c28f6395e2e7d"
+    },
+    "graphics/bullet-lingering/neutron-accent.png": {
+      "quality": "ultra",
+      "sha256": "0a41be69c81fc33a5523258889d988f7d32c92f04b2fa2b4fa6c7d6a10b195e5",
+      "previous_sha256": "c4848893b171efad9cb41eae0be87a670b0c30282d15dad6977d6dd92775f4f5"
+    },
+    "graphics/bullet-lingering/neutron-primary.png": {
+      "quality": "ultra",
+      "sha256": "e4a693afbf9a6719d469631c39eb3736a4cbf6cab586b3d91f04844578cd3ede",
+      "previous_sha256": "0138208b9d3f91602ebb46ef9abf13c942b55d6d30dfe2d9f03a9d3aaf161285"
+    },
+    "graphics/bullet-lingering/neutron-release-1.png": {
+      "quality": "ultra",
+      "sha256": "ae226b8cc3e3dbbb8a5ad004fd1073ada848804ba90d4bbbaa3546fe4c25a335",
+      "previous_sha256": "745a1fa89607d1ea29046be1046af98bb031a46ec391225681c1fc0aad7678f0"
+    },
+    "graphics/bullet-lingering/neutron-release-2.png": {
+      "quality": "ultra",
+      "sha256": "ebe34a870f46749c1eb121e833adba405627f79de5975949514e433348554644",
+      "previous_sha256": "1c55d9de044d99e480ac8ad07ef97076e52be3af87d6fa987ca0574ed9de0df8"
+    },
+    "graphics/bullet-lingering/neutron-release-3.png": {
+      "quality": "ultra",
+      "sha256": "8ae45c4d7af30ff9dbcb7453807f4133a8d51c08cff4ae9500b09eb3f5e7ebe7",
+      "previous_sha256": "6e8c95e97204d07eb9a364177ab5fd8ea779fa03f0f53fc3a4513fefbce2c08c"
+    },
+    "graphics/bullet-lingering/oxyfluoride-accent.png": {
+      "quality": "ultra",
+      "sha256": "37be624a2a1cc7b487641be44dabd54cea86ba87b9d99f8f33fc69e6a821553b",
+      "previous_sha256": "b82e2380c63eacf558881a66ef2c858b11c40e753269669d45aaa876fbe7b849"
+    },
+    "graphics/bullet-lingering/oxyfluoride-primary.png": {
+      "quality": "ultra",
+      "sha256": "d3abe31c7d03b39f802dfc7f8da651b1157ed3451fad565ef1b4689d8f9ea9c7",
+      "previous_sha256": "0b8ecb6f7cd6e5bd66c76cf9669c34881fc4dd81368034c577e32c0c85232a93"
+    },
+    "graphics/bullet-lingering/oxyfluoride-release-1.png": {
+      "quality": "ultra",
+      "sha256": "c71f5f70b53dbaa4251c4ef0365b25d9d2c09457a9a5b8bf7b7b72e9a7d32620",
+      "previous_sha256": "07ab5aab8f2c593610eeb0f2888510180ad5dbb7cd3e2a4cb2d925c90b0dd8bc"
+    },
+    "graphics/items/exotic-magazines/arc-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/arc-ammo.png",
+      "sha256": "98d9d17966fc9981edc8cf3d0b2e850c39635a8be619eafe2c6ddc2072fd1951"
+    },
+    "graphics/items/exotic-magazines/compound-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/compound-ammo.png",
+      "sha256": "ab6205eaf945045f6cc1134595b5ad4e27926c49610dc4538a50889a92edb4ac"
+    },
+    "graphics/items/exotic-magazines/corrosive-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/corrosive-ammo.png",
+      "sha256": "b2688ff46c9fc65b3fbc0ddba1132c86e0b2fb191053704d2c19cf2ef2140c28"
+    },
+    "graphics/items/exotic-magazines/cryo-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/cryo-ammo.png",
+      "sha256": "e04796dea17e3a62a3c4fa7196095e3ce0f4f6b177ebc2de31591b7e6d39e0eb"
+    },
+    "graphics/items/exotic-magazines/hexafluoride-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/hexafluoride-ammo.png",
+      "sha256": "1bfd74918dbae6263cfd01c68130adfac22c5be010a4e319c80af90813363884"
+    },
+    "graphics/items/exotic-magazines/morphium-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/morphium-ammo.png",
+      "sha256": "fb0d4294625744b4457eaa2a0b6e01d512fd10739c399425dbc2526d9fea2099"
+    },
+    "graphics/items/exotic-magazines/neutron-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/neutron-ammo.png",
+      "sha256": "1e8ed83ea47a5967f7b72160b6b8afd4bf7d1f9e60af03d9bd80ea0e48d3d161"
+    },
+    "graphics/items/exotic-magazines/oxyfluoride-ammo.png": {
+      "quality": "raster original",
+      "source": "exotic-space-industries-remembrance-graphics-4/graphics/items/exotic-magazines/oxyfluoride-ammo.png",
+      "sha256": "dac49a044c384f85a5ed7f265ab6dd62b79ff4082ec16c480c7b5698309e9d7d"
+    }
+  }
+}

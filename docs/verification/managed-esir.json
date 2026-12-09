@@ -1,0 +1,116 @@
+{
+  "engine": "2.1.25",
+  "scope": "ESIR's first SALVO extraction, before the Compound art revision",
+  "outcome": "All required profiles passed across two strict managed invocations.",
+  "original_run": "6470a5bcee934637a3884befb57ce8e2",
+  "optional_dependency_retry": "09976475c5ae4602a2758385a0ac9327",
+  "original_wrapper_status": "failed",
+  "retry_wrapper_status": "ok",
+  "identical_source_files": 1103,
+  "profile_sha256": "6b57c9bc59bbf0cf3887bee1e2fac648e4550af4412a12350050ee114b987572",
+  "stages": {
+    "scoped-static": "passed",
+    "final-data": "passed",
+    "assets": "passed"
+  },
+  "profiles": [
+    {
+      "suite": "bullet-visuals",
+      "profile": "off-ballistic",
+      "run_id": "332029ee42814e92960f6161c4c4e079",
+      "phases": {
+        "candidate": 436,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "lean-ballistic",
+      "run_id": "7892b1234d5c46ce8ce31deaf78ca516",
+      "phases": {
+        "candidate": 472,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "standard-ballistic",
+      "run_id": "68836d1f9aae4b9c8e0ae48a02693555",
+      "phases": {
+        "candidate": 481,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "off-instant",
+      "run_id": "34c86f8d234b4d12b930a71a6f0332da",
+      "phases": {
+        "candidate": 381,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "lean-instant",
+      "run_id": "11cd3e23d8464f9ba3ca09f1cddd6507",
+      "phases": {
+        "candidate": 458,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "standard-instant",
+      "run_id": "80b65f0f747742268dccf3ce58c74f34",
+      "phases": {
+        "candidate": 458,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "shared-foreign",
+      "run_id": "f71badda55ec475c86163d7517e270d0",
+      "phases": {
+        "candidate": 463,
+        "reload": 53
+      }
+    },
+    {
+      "suite": "exotic-magazines",
+      "profile": "default",
+      "run_id": "440ee6fba25f4c95b0a3b034db4e5039",
+      "phases": {
+        "candidate": 76
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "trails-standard",
+      "run_id": "7f716499a2df43dd900c5a5f8f1a5f6d",
+      "phases": {
+        "candidate": 482,
+        "reload": 54
+      }
+    },
+    {
+      "suite": "bullet-visuals",
+      "profile": "trails-off",
+      "run_id": "255621acdf5b403c8ac62607237df634",
+      "phases": {
+        "candidate": 382,
+        "reload": 54
+      }
+    }
+  ],
+  "native_assertions": 4568,
+  "initial_settings": {
+    "startup": 278,
+    "runtime-global": 132,
+    "runtime-per-user": 45
+  },
+  "created_settings_sha256": "dc67e4269723c666c7bd83ce716ee04037dd7f33eca2b5f92c428c185b8a1f45",
+  "host_impact": "PASS: 162 startup/delivery/compatibility scenarios, 3564 preserved payloads, 4752 custom layers, 11 families; offline Lua only",
+  "host_flight_scale": "PASS: 72 setting/delivery scenarios, 7032 sprite layers, 11 families; offline Lua only"
+}

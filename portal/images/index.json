@@ -1,0 +1,426 @@
+{
+  "width": 720,
+  "height": 480,
+  "clips": {
+    "firearm-projectile.webp": {
+      "grid": {
+        "bytes": 490468,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 2207300,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "firearm-hit.webp": {
+      "grid": {
+        "bytes": 58630,
+        "source_ticks": 66,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 236794,
+        "source_ticks": 66,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "piercing-projectile.webp": {
+      "grid": {
+        "bytes": 161658,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 891750,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "piercing-hit.webp": {
+      "grid": {
+        "bytes": 48180,
+        "source_ticks": 66,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 188376,
+        "source_ticks": 66,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "uranium-projectile.webp": {
+      "grid": {
+        "bytes": 455726,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 2140234,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "uranium-hit.webp": {
+      "grid": {
+        "bytes": 66444,
+        "source_ticks": 66,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 273004,
+        "source_ticks": 66,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "arc-projectile.webp": {
+      "grid": {
+        "bytes": 461456,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 2160318,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "arc-hit.webp": {
+      "grid": {
+        "bytes": 30328,
+        "source_ticks": 66,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 116664,
+        "source_ticks": 66,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "arc-sticker.webp": {
+      "grid": {
+        "bytes": 3956142,
+        "source_ticks": 105,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 7848276,
+        "source_ticks": 105,
+        "stride": 1,
+        "quality": 83
+      }
+    },
+    "compound-projectile.webp": {
+      "grid": {
+        "bytes": 286440,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 1383850,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "compound-hit.webp": {
+      "grid": {
+        "bytes": 43348,
+        "source_ticks": 90,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 172708,
+        "source_ticks": 90,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "compound-sticker.webp": {
+      "grid": {
+        "bytes": 4644036,
+        "source_ticks": 195,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 9251196,
+        "source_ticks": 195,
+        "stride": 1,
+        "quality": 83
+      }
+    },
+    "corrosive-projectile.webp": {
+      "grid": {
+        "bytes": 464208,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 2098956,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "corrosive-hit.webp": {
+      "grid": {
+        "bytes": 62920,
+        "source_ticks": 114,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 260422,
+        "source_ticks": 114,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "corrosive-sticker.webp": {
+      "grid": {
+        "bytes": 9453094,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 9906704,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 84
+      }
+    },
+    "cryo-projectile.webp": {
+      "grid": {
+        "bytes": 501080,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 2309642,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "cryo-hit.webp": {
+      "grid": {
+        "bytes": 39732,
+        "source_ticks": 90,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 162844,
+        "source_ticks": 90,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "cryo-sticker.webp": {
+      "grid": {
+        "bytes": 8510662,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 9017370,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 84
+      }
+    },
+    "hexafluoride-projectile.webp": {
+      "grid": {
+        "bytes": 387742,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 1858916,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "hexafluoride-hit.webp": {
+      "grid": {
+        "bytes": 47584,
+        "source_ticks": 114,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 191410,
+        "source_ticks": 114,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "hexafluoride-sticker.webp": {
+      "grid": {
+        "bytes": 7689594,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 8112228,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 84
+      }
+    },
+    "morphium-projectile.webp": {
+      "grid": {
+        "bytes": 492238,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 2181050,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "morphium-hit.webp": {
+      "grid": {
+        "bytes": 45318,
+        "source_ticks": 90,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 192066,
+        "source_ticks": 90,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "morphium-sticker.webp": {
+      "grid": {
+        "bytes": 8835370,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 77
+      },
+      "detail": {
+        "bytes": 9784534,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 80
+      }
+    },
+    "neutron-projectile.webp": {
+      "grid": {
+        "bytes": 387532,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 1944628,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "neutron-hit.webp": {
+      "grid": {
+        "bytes": 33614,
+        "source_ticks": 90,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 133774,
+        "source_ticks": 90,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "neutron-sticker.webp": {
+      "grid": {
+        "bytes": 7917950,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 8295684,
+        "source_ticks": 250,
+        "stride": 2,
+        "quality": 84
+      }
+    },
+    "oxyfluoride-projectile.webp": {
+      "grid": {
+        "bytes": 393172,
+        "source_ticks": 30,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 1769858,
+        "source_ticks": 30,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "oxyfluoride-hit.webp": {
+      "grid": {
+        "bytes": 43044,
+        "source_ticks": 90,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 171652,
+        "source_ticks": 90,
+        "stride": 1,
+        "quality": 96
+      }
+    },
+    "oxyfluoride-sticker.webp": {
+      "grid": {
+        "bytes": 6218434,
+        "source_ticks": 195,
+        "stride": 2,
+        "quality": 83
+      },
+      "detail": {
+        "bytes": 6545788,
+        "source_ticks": 195,
+        "stride": 2,
+        "quality": 84
+      }
+    }
+  }
+}

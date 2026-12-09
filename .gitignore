@@ -1,0 +1,4 @@
+/.factorio-qc/
+__pycache__/
+*.pyc
+*.blend1

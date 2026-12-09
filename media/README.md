@@ -1,0 +1,4 @@
+# Native captures
+[Release-range comparison](release-range.png) is a four-lane Factorio 2.1.25 capture. Left is scenario tick 28. Right is tick 46, after the target crosses four tiles. Each captured panel keeps the same native camera and scale. The [scenario](../night-range/README.md) and [pixel counts](../docs/verification/release-range.json) accompany the image.
+
+The [Compound animation](compound-waves.webp) follows one 240-tick discharge cycle in Factorio. Lean occupies the upper row and Standard the lower one. The biter crosses four tiles during the second volley and returns for the final wave. The [two-frame comparison](compound-release-range.png) shows the detached sparks at the old contact while the compact plate follows the biter. [Render and native measurements](../docs/verification/compound-discharge.json).

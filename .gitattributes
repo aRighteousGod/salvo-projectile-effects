@@ -1,0 +1,12 @@
+*.lua text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.png -text
+*.webp -text
+*.zip -text
+*.jpg -text
+*.html text eol=lf
+/media/master/*.mp4 filter=lfs diff=lfs merge=lfs -text
+/media/master/*.wav filter=lfs diff=lfs merge=lfs -text
+/salvo-projectile-effects/LICENSE.md -text

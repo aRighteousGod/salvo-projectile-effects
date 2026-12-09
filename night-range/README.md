@@ -1,0 +1,2 @@
+# Release range
+Load the development-only `salvo-range` mod with base and the packaged SALVO library. Start the scenario `salvo-range/release-range`. Six lanes show Cryo, Hexafluoride and Compound in Lean and Standard. The target crosses four tiles after the first release. At tick 46, look for snowflakes, vapor or sparks at the former target position and the attached effect on the moving host. The scenario writes an empty reference and four native screenshots per lane under `script-output/salvo-range/`.

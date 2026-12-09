@@ -1,0 +1,26 @@
+[
+  {
+    "family": "cryo",
+    "fidelity": "lean",
+    "former_anchor_changed_pixels": 435,
+    "new_anchor_changed_pixels": 10789
+  },
+  {
+    "family": "cryo",
+    "fidelity": "standard",
+    "former_anchor_changed_pixels": 435,
+    "new_anchor_changed_pixels": 11448
+  },
+  {
+    "family": "hexafluoride",
+    "fidelity": "lean",
+    "former_anchor_changed_pixels": 1859,
+    "new_anchor_changed_pixels": 10238
+  },
+  {
+    "family": "hexafluoride",
+    "fidelity": "standard",
+    "former_anchor_changed_pixels": 1859,
+    "new_anchor_changed_pixels": 9854
+  }
+]

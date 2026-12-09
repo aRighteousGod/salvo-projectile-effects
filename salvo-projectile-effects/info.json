@@ -1,0 +1,10 @@
+{
+  "name": "salvo-projectile-effects",
+  "version": "1.0.0",
+  "title": "SALVO — Small Arms Library of Visual Ordnance",
+  "author": "aRighteousGod",
+  "license": "GPL-3.0-or-later",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.23"],
+  "description": "Eleven composable small-arms visual families with projectile bodies, trails, impact bursts, lingering reactions, muzzle flashes and magazine pictures."
+}

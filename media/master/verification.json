@@ -1,0 +1,135 @@
+{
+  "duration_seconds": 120,
+  "frames": 7200,
+  "fps": "60/1",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "source": "Factorio 2.1.25 native graphical client",
+  "turrets": "ESIR ei-gatling-turret",
+  "turret_final_data": {
+    "name": "ei-gatling-turret",
+    "full_ESIR_sha256": "3fb5626a7cd4d22611bc56e21ef7d4910c8858e4e2ae3ae9a2498b94be88f95c",
+    "filmed_sha256": "3fb5626a7cd4d22611bc56e21ef7d4910c8858e4e2ae3ae9a2498b94be88f95c"
+  },
+  "siege": {
+    "waves": 28,
+    "kills": 2422,
+    "spawned": 2493,
+    "peak": 225,
+    "total": {
+      "fire/neutron": 2594,
+      "fire/oxyfluoride": 2683,
+      "fire/compound": 2661,
+      "fire/uranium": 2968,
+      "fire/cryo": 2689,
+      "fire/firearm": 3094,
+      "fire/morphium": 2711,
+      "fire/corrosive": 2596,
+      "fire/arc": 2906,
+      "fire/piercing": 3124,
+      "fire/hexafluoride": 2764,
+      "hit/compound": 2640,
+      "hit/uranium": 3118,
+      "hit/corrosive": 2552,
+      "hit/cryo": 2646,
+      "hit/neutron": 2547,
+      "hit/arc": 2881,
+      "hit/piercing": 3191,
+      "hit/oxyfluoride": 2641,
+      "hit/firearm": 3058,
+      "hit/morphium": 2664,
+      "hit/hexafluoride": 2717
+    },
+    "turret": "ei-gatling-turret",
+    "guns": 22,
+    "breach_ticks": 0,
+    "inner": 436,
+    "outer": 327,
+    "wall": "plated-wall",
+    "wall_health": 1000,
+    "wall_ranks": 7,
+    "network": 1,
+    "panels": 36,
+    "accumulators": 27,
+    "poles": 33,
+    "initial_joules": 135000000,
+    "daytime": 0.345,
+    "ballistics": "terminal-barrage",
+    "radiance": "apotheosis"
+  },
+  "siege_seconds_with_native_fire": 32,
+  "chapters": [
+    [
+      0.0,
+      "SALVO"
+    ],
+    [
+      4.0,
+      "Firearm"
+    ],
+    [
+      8.0,
+      "Piercing"
+    ],
+    [
+      12.0,
+      "Uranium"
+    ],
+    [
+      16.0,
+      "Arc"
+    ],
+    [
+      24.0,
+      "Compound"
+    ],
+    [
+      32.0,
+      "Corrosive"
+    ],
+    [
+      40.0,
+      "Cryo"
+    ],
+    [
+      48.0,
+      "Hexafluoride"
+    ],
+    [
+      56.0,
+      "Morphium"
+    ],
+    [
+      64.0,
+      "Neutron"
+    ],
+    [
+      72.0,
+      "Oxyfluoride"
+    ],
+    [
+      80.0,
+      "Battery fire"
+    ],
+    [
+      88.0,
+      "The perimeter"
+    ]
+  ],
+  "video_sha256": "90cebe2c5cec294848f2a97e2b7a6550563c90018996ec7a3c7c8fbefaaa7ebd",
+  "audio_sha256": "c81d889878e70035b952b791860221ec56ad50c5bdb1cba546eb982bdd3823e4",
+  "music": "StreamBeats / Renegade / Plasma Connection",
+  "music_take_seconds": [
+    [
+      0,
+      112.54
+    ],
+    [
+      138.75,
+      146.25
+    ]
+  ],
+  "full_av_decode": true
+}

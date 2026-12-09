@@ -1,0 +1,681 @@
+{
+  "engine": "2.1.25",
+  "package_sha256": "b5b24ff70d34ba777bcd31770d97243f2cbe31bee797acf6ecdd2070e21021b8",
+  "shots": {
+    "arc-standard-instant": {
+      "family": "arc",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 159,
+      "sticker": 150,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "arc-lean-instant": {
+      "family": "arc",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 159,
+      "sticker": 150,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "arc-standard-projectile": {
+      "family": "arc",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 168,
+      "sticker": 150,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "arc-lean-projectile": {
+      "family": "arc",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 168,
+      "sticker": 150,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "compound-standard-instant": {
+      "family": "compound",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 249,
+      "sticker": 240,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "compound-lean-instant": {
+      "family": "compound",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 249,
+      "sticker": 240,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "compound-standard-projectile": {
+      "family": "compound",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 258,
+      "sticker": 240,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "compound-lean-projectile": {
+      "family": "compound",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 258,
+      "sticker": 240,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "corrosive-standard-instant": {
+      "family": "corrosive",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 316,
+      "sticker": 300,
+      "stationary_samples": 48,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "corrosive-lean-instant": {
+      "family": "corrosive",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 316,
+      "sticker": 300,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "corrosive-standard-projectile": {
+      "family": "corrosive",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 325,
+      "sticker": 300,
+      "stationary_samples": 48,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "corrosive-lean-projectile": {
+      "family": "corrosive",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 325,
+      "sticker": 300,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "cryo-standard-instant": {
+      "family": "cryo",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 333,
+      "sticker": 300,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "cryo-lean-instant": {
+      "family": "cryo",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 333,
+      "sticker": 300,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "cryo-standard-projectile": {
+      "family": "cryo",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 342,
+      "sticker": 300,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "cryo-lean-projectile": {
+      "family": "cryo",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 342,
+      "sticker": 300,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "hexafluoride-standard-instant": {
+      "family": "hexafluoride",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 369,
+      "sticker": 360,
+      "stationary_samples": 48,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "hexafluoride-lean-instant": {
+      "family": "hexafluoride",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 369,
+      "sticker": 360,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "hexafluoride-standard-projectile": {
+      "family": "hexafluoride",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 378,
+      "sticker": 360,
+      "stationary_samples": 48,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "hexafluoride-lean-projectile": {
+      "family": "hexafluoride",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 378,
+      "sticker": 360,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "morphium-standard-instant": {
+      "family": "morphium",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 429,
+      "sticker": 420,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "morphium-lean-instant": {
+      "family": "morphium",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 429,
+      "sticker": 420,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "morphium-standard-projectile": {
+      "family": "morphium",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 438,
+      "sticker": 420,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "morphium-lean-projectile": {
+      "family": "morphium",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 438,
+      "sticker": 420,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "neutron-standard-instant": {
+      "family": "neutron",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 393,
+      "sticker": 360,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "neutron-lean-instant": {
+      "family": "neutron",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 393,
+      "sticker": 360,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "neutron-standard-projectile": {
+      "family": "neutron",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 402,
+      "sticker": 360,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "neutron-lean-projectile": {
+      "family": "neutron",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 402,
+      "sticker": 360,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "oxyfluoride-standard-instant": {
+      "family": "oxyfluoride",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 282,
+      "sticker": 240,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "oxyfluoride-lean-instant": {
+      "family": "oxyfluoride",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 282,
+      "sticker": 240,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "oxyfluoride-standard-projectile": {
+      "family": "oxyfluoride",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 291,
+      "sticker": 240,
+      "stationary_samples": 36,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "oxyfluoride-lean-projectile": {
+      "family": "oxyfluoride",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 291,
+      "sticker": 240,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "firearm-standard-instant": {
+      "family": "firearm",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 41,
+      "sticker": 0,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "firearm-lean-instant": {
+      "family": "firearm",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 41,
+      "sticker": 0,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "firearm-standard-projectile": {
+      "family": "firearm",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 50,
+      "sticker": 0,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "firearm-lean-projectile": {
+      "family": "firearm",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 50,
+      "sticker": 0,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "piercing-standard-instant": {
+      "family": "piercing",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 41,
+      "sticker": 0,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "piercing-lean-instant": {
+      "family": "piercing",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 41,
+      "sticker": 0,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "piercing-standard-projectile": {
+      "family": "piercing",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 50,
+      "sticker": 0,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "piercing-lean-projectile": {
+      "family": "piercing",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 50,
+      "sticker": 0,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    },
+    "uranium-standard-instant": {
+      "family": "uranium",
+      "tier": "standard",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 41,
+      "sticker": 0,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -10,
+        "x": 5
+      }
+    },
+    "uranium-lean-instant": {
+      "family": "uranium",
+      "tier": "lean",
+      "mode": "instant",
+      "hit": 0,
+      "frames": 41,
+      "sticker": 0,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 30,
+        "x": 5
+      }
+    },
+    "uranium-standard-projectile": {
+      "family": "uranium",
+      "tier": "standard",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 50,
+      "sticker": 0,
+      "stationary_samples": 24,
+      "contact": {
+        "y": -30,
+        "x": 5
+      }
+    },
+    "uranium-lean-projectile": {
+      "family": "uranium",
+      "tier": "lean",
+      "mode": "projectile",
+      "hit": 9,
+      "frames": 50,
+      "sticker": 0,
+      "stationary_samples": 12,
+      "contact": {
+        "y": 10,
+        "x": 5
+      }
+    }
+  },
+  "right_edge_pixel_check": {
+    "area": [
+      820,
+      50,
+      896,
+      182
+    ],
+    "ticks_after_projectile_contact": [
+      1,
+      5
+    ],
+    "channel_threshold": 32,
+    "peak_changed_pixels": {
+      "arc-standard-projectile": {
+        "before": 59,
+        "after": 0
+      },
+      "arc-lean-projectile": {
+        "before": 68,
+        "after": 0
+      },
+      "compound-standard-projectile": {
+        "before": 89,
+        "after": 0
+      },
+      "compound-lean-projectile": {
+        "before": 102,
+        "after": 0
+      },
+      "corrosive-standard-projectile": {
+        "before": 171,
+        "after": 0
+      },
+      "corrosive-lean-projectile": {
+        "before": 167,
+        "after": 0
+      },
+      "cryo-standard-projectile": {
+        "before": 72,
+        "after": 0
+      },
+      "cryo-lean-projectile": {
+        "before": 68,
+        "after": 0
+      },
+      "hexafluoride-standard-projectile": {
+        "before": 84,
+        "after": 0
+      },
+      "hexafluoride-lean-projectile": {
+        "before": 22,
+        "after": 0
+      },
+      "morphium-standard-projectile": {
+        "before": 88,
+        "after": 0
+      },
+      "morphium-lean-projectile": {
+        "before": 48,
+        "after": 0
+      },
+      "neutron-standard-projectile": {
+        "before": 78,
+        "after": 0
+      },
+      "neutron-lean-projectile": {
+        "before": 61,
+        "after": 0
+      },
+      "oxyfluoride-standard-projectile": {
+        "before": 71,
+        "after": 0
+      },
+      "oxyfluoride-lean-projectile": {
+        "before": 29,
+        "after": 0
+      },
+      "firearm-standard-projectile": {
+        "before": 169,
+        "after": 0
+      },
+      "firearm-lean-projectile": {
+        "before": 52,
+        "after": 0
+      },
+      "piercing-standard-projectile": {
+        "before": 110,
+        "after": 0
+      },
+      "piercing-lean-projectile": {
+        "before": 22,
+        "after": 0
+      },
+      "uranium-standard-projectile": {
+        "before": 293,
+        "after": 0
+      },
+      "uranium-lean-projectile": {
+        "before": 112,
+        "after": 0
+      }
+    }
+  }
+}

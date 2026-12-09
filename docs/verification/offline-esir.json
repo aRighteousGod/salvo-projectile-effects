@@ -1,0 +1,14 @@
+[
+  {
+    "script": "scripts/art/bullet-lingering/check.lua",
+    "result": "PASS: 16 sticker definitions across 27 independent startup combinations"
+  },
+  {
+    "script": "scripts/qc/bullet-impacts/test_effects.lua",
+    "result": "PASS: 162 startup/delivery/compatibility scenarios, 3564 preserved payloads, 4752 custom layers, 11 families; offline Lua only"
+  },
+  {
+    "script": "scripts/qc/bullet-visuals/test_scale.lua",
+    "result": "PASS: 72 setting/delivery scenarios, 7032 sprite layers, 11 families; offline Lua only"
+  }
+]

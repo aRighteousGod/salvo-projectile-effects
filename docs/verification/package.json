@@ -1,0 +1,42 @@
+{
+  "sha256": "21c4818560c4a9edf1a63d4e15cd6a38e97f44287d3db0e998872193e7e296a2",
+  "zip_bytes": 18955060,
+  "verified_pngs": 213,
+  "packaged_files": 222,
+  "effect_sheets": 205,
+  "magazine_pictures": 8,
+  "pngs_matching_extraction": 184,
+  "changed_from_extraction": [
+    "graphics/bullet-lingering/compound-accent.png",
+    "graphics/bullet-lingering/compound-primary.png",
+    "graphics/bullet-lingering/compound-release-1.png",
+    "graphics/bullet-lingering/hexafluoride-accent.png",
+    "graphics/bullet-lingering/hexafluoride-primary.png",
+    "graphics/bullet-lingering/hexafluoride-release-1.png",
+    "graphics/bullet-lingering/hexafluoride-release-2.png",
+    "graphics/bullet-lingering/hexafluoride-release-3.png",
+    "graphics/bullet-lingering/hexafluoride-release-4.png",
+    "graphics/bullet-lingering/morphium-accent.png",
+    "graphics/bullet-lingering/morphium-primary.png",
+    "graphics/bullet-lingering/neutron-accent.png",
+    "graphics/bullet-lingering/neutron-primary.png",
+    "graphics/bullet-lingering/neutron-release-1.png",
+    "graphics/bullet-lingering/neutron-release-2.png",
+    "graphics/bullet-lingering/neutron-release-3.png",
+    "graphics/bullet-lingering/oxyfluoride-accent.png",
+    "graphics/bullet-lingering/oxyfluoride-primary.png",
+    "graphics/bullet-lingering/oxyfluoride-release-1.png"
+  ],
+  "added_after_extraction": [
+    "graphics/bullet-lingering/compound-release-10.png",
+    "graphics/bullet-lingering/compound-release-11.png",
+    "graphics/bullet-lingering/compound-release-2.png",
+    "graphics/bullet-lingering/compound-release-3.png",
+    "graphics/bullet-lingering/compound-release-4.png",
+    "graphics/bullet-lingering/compound-release-5.png",
+    "graphics/bullet-lingering/compound-release-6.png",
+    "graphics/bullet-lingering/compound-release-7.png",
+    "graphics/bullet-lingering/compound-release-8.png",
+    "graphics/bullet-lingering/compound-release-9.png"
+  ]
+}
