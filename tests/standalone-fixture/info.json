@@ -1,0 +1,1 @@
+{"name":"salvo-standalone-test","version":"1.0.0","factorio_version":"2.1","title":"SALVO standalone acceptance fixture","author":"SALVO","dependencies":["base","salvo-projectile-effects","? space-age","? bullet-trails","? exotic-space-industries-remembrance"]}

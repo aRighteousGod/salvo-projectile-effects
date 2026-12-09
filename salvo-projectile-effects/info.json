@@ -1,10 +1,20 @@
 {
   "name": "salvo-projectile-effects",
-  "version": "1.0.0",
-  "title": "SALVO — Small Arms Library of Visual Ordnance",
+  "version": "1.0.1",
+  "title": "SALVO (Small Arms Library of Visual Ordnance)",
   "author": "aRighteousGod",
   "license": "GPL-3.0-or-later",
   "factorio_version": "2.1",
-  "dependencies": ["base >= 2.1.23"],
-  "description": "Eleven composable small-arms visual families with projectile bodies, trails, impact bursts, lingering reactions, muzzle flashes and magazine pictures."
+  "dependencies": [
+    "base >= 2.1.23", "? space-age", "? informatron", "? bullet-trails",
+    "? fire-lights-fork", "? fire-lights", "? distant-misfires-2_1-fork", "? distant-misfires",
+    "(?) ArmouredBiters", "(?) ArmouredBiters21Compat", "(?) Cold_biters", "(?) Explosive_biters",
+    "(?) Toxic_biters", "(?) Electric_flying_enemies", "(?) Arachnids_enemy", "(?) bobenemies",
+    "(?) RampantArsenalFork", "(?) rampant-arsenal-updated", "(?) Additional-Turret-revived",
+    "(?) bobwarfare", "(?) scattergun_turret", "(?) minigun-turret-HD", "(?) snouz_long_electric_gun_turret",
+    "(?) ammo-turret-tweaks", "(?) Krastorio2", "(?) Krastorio2-spaced-out", "(?) factorioplus", "(?) 5dim_battlefield",
+    "(?) bobtech", "(?) bobplates", "(?) bobrevamp", "(?) pycoalprocessing", "(?) pyhightech", "(?) pyalternativeenergy", "(?) pypostprocessing",
+    "(?) space-exploration", "(?) space-exploration-postprocess", "(?) nullius", "(?) Ultracube"
+  ],
+  "description": "Eleven small-arms families with physical projectiles, combat lighting and eight craftable exotic magazines for vanilla and Space Age. Includes a Lua visual-effects library for other mods."
 }

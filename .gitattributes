@@ -1,4 +1,6 @@
 *.lua text eol=lf
+/salvo-projectile-effects/locale/**/*.cfg text eol=lf
+/salvo-projectile-effects/changelog.txt text eol=lf
 *.py text eol=lf
 *.md text eol=lf
 *.json text eol=lf

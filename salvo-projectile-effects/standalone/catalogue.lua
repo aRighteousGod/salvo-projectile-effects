@@ -1,0 +1,26 @@
+-- ESIR's unscaled direct damage, damage per second and movement multipliers.
+-- Batch recipes consume five magazines. Each input tuple is {prototype, amount}.
+return {
+    {key="compound", damage={{"physical",44},{"electric",28}}, dot={"electric",5}, move=0.7,
+        base={"battery",{"battery",2},{"explosives",1}}},
+    {key="corrosive", damage={{"physical",40},{"acid",18}}, dot={"acid",4}, move=0.7,
+        base={"sulfur-processing",{"sulfur",5},{"sulfuric-acid",20}}},
+    {key="oxyfluoride", damage={{"physical",42},{"salvo-oxyfluoride",24}}, dot={"salvo-oxyfluoride",6}, move=0.85,
+        base={"military-3",{"explosives",3},{"light-oil",10}},
+        space={"tungsten-carbide",{"tungsten-carbide",2},{"explosives",3}}},
+    {key="arc", damage={{"physical",32},{"electric",44}}, dot={"electric",6}, move=0.35,
+        base={"laser",{"battery",4},{"advanced-circuit",1}},
+        space={"electromagnetic-plant",{"supercapacitor",1},{"holmium-plate",1}}},
+    {key="morphium", damage={{"physical",34},{"salvo-morphium",14}}, dot={"salvo-morphium",5}, move=0.65,
+        base={"processing-unit",{"processing-unit",1},{"plastic-bar",2}},
+        space={"bioflux",{"bioflux",2},{"advanced-circuit",1}}},
+    {key="cryo", damage={{"physical",36},{"salvo-cold",14}}, dot={"salvo-cold",3}, move=0.5,
+        base={"military-4",{"battery",2},{"water",20}},
+        space={"cryogenic-plant",{"fluoroketone-cold",10},{"lithium-plate",1}}},
+    {key="hexafluoride", damage={{"physical",48},{"salvo-hexafluoride",10},{"salvo-radiological",6}}, dot={"salvo-hexafluoride",5}, move=0.75,
+        base={"uranium-processing",{"uranium-238",1},{"sulfuric-acid",20}},
+        space={"cryogenic-plant",{"uranium-238",1},{"fluorine",10}}},
+    {key="neutron", damage={{"physical",60},{"salvo-radiological",16}}, dot={"salvo-radiological",7}, move=0.85,
+        base={"uranium-ammo",{"uranium-235",1},{"processing-unit",1}},
+        space={"quantum-processor",{"quantum-processor",1},{"uranium-235",1}}},
+}

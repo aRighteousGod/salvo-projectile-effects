@@ -1,1 +1,1 @@
-{"name":"salvo-range","version":"1.0.0","factorio_version":"2.1","title":"SALVO release range","author":"aRighteousGod","dependencies":["base","salvo-projectile-effects"]}
+{"name":"salvo-range","version":"1.0.0","factorio_version":"2.1","title":"SALVO release range","author":"aRighteousGod","dependencies":["base","salvo-projectile-effects >= 1.0.1"]}

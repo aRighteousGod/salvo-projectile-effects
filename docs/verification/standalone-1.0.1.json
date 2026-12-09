@@ -1,0 +1,373 @@
+{
+  "checks": {
+    "5dim": {
+      "evidence": {
+        "5dim": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 piercing-rounds-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,military-2 piercing-rounds-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives,advanced-oil-processing piercing-rounds-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=laser,military-2 piercing-rounds-magazine=ok battery=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=processing-unit,military-2 piercing-rounds-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 piercing-rounds-magazine=ok battery=ok water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 piercing-rounds-magazine=ok uranium-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo uranium-rounds-magazine=ok uranium-235=ok processing-unit=ok"
+        ]
+      },
+      "observations": [],
+      "profiles": [
+        "5dim"
+      ],
+      "status": "passed"
+    },
+    "Ultracube": {
+      "mod_archive": "Ultracube_0.8.3.zip",
+      "observations": [],
+      "profiles": [
+        "peaceful"
+      ],
+      "status": "passed"
+    },
+    "bobs": {
+      "evidence": {
+        "bobs": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 piercing-rounds-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,military-2 piercing-rounds-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives piercing-rounds-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=laser,advanced-circuit,military-2 piercing-rounds-magazine=ok battery=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=processing-unit,military-2 piercing-rounds-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 piercing-rounds-magazine=ok battery=ok water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 piercing-rounds-magazine=ok uranium-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo uranium-rounds-magazine=ok uranium-235=ok processing-unit=ok"
+        ]
+      },
+      "observations": [],
+      "profiles": [
+        "bobs"
+      ],
+      "status": "passed"
+    },
+    "combat-and-inventories": {
+      "observations": [
+        "SALVO_UPGRADE_PASS",
+        "SALVO_STOCK_REMOVAL_PASS",
+        "SALVO_COMBAT_PASS"
+      ],
+      "profiles": [
+        "old",
+        "upgrade",
+        "stock",
+        "remove",
+        "armed",
+        "fire"
+      ],
+      "status": "passed"
+    },
+    "enemies-and-counterparts": {
+      "evidence": {
+        "ArmouredBiters": [
+          "SALVO_ENEMY_PASS {arachnid = 20, armoured = 6, cold = 18, [\"electric-unit\"] = 22, explosive = 38, immune = true, pentapod = 12, toxic = 38, weak = true}"
+        ],
+        "ArmouredBiters21Compat": [
+          "SALVO_ENEMY_PASS {arachnid = 20, armoured = 6, cold = 18, [\"electric-unit\"] = 22, explosive = 38, immune = true, pentapod = 12, toxic = 38, weak = true}"
+        ]
+      },
+      "observations": [
+        "SALVO_COMPAT_PASS"
+      ],
+      "profiles": [
+        "ArmouredBiters",
+        "ArmouredBiters21Compat",
+        "custom-armor",
+        "library-informatron",
+        "distant-misfires",
+        "distant-misfires-2_1-fork",
+        "fire-lights",
+        "fire-lights-fork",
+        "released-ballistics",
+        "released-lighting",
+        "released-both"
+      ],
+      "status": "passed"
+    },
+    "esir": {
+      "dependencies": [
+        "Accumulator-V2",
+        "Arachnids_enemy",
+        "ArmouredBiters",
+        "Assembler-Reskin",
+        "Cold_biters",
+        "Electric_flying_enemies",
+        "Explosive_biters",
+        "PollutionCombinator-JamieFork",
+        "SolarMatrix",
+        "SteampunkLamp",
+        "Toxic_biters",
+        "air-scrubber",
+        "assault_spidertron_V2",
+        "atan-ash-fork",
+        "ch-concentrated-solar",
+        "doeworks-deer-continued",
+        "elevated-pipes",
+        "enhanced-walls-continued",
+        "exotic-space-industries-remembrance",
+        "exotic-space-industries-remembrance-graphics-1",
+        "exotic-space-industries-remembrance-graphics-2",
+        "exotic-space-industries-remembrance-graphics-3",
+        "exotic-space-industries-remembrance-graphics-4",
+        "exotic-space-industries-remembrance-graphics-5",
+        "exotic-space-industries-remembrance-graphics-6",
+        "exotic-space-industries-remembrance-graphics-7",
+        "exotic-space-industries-remembrance-graphics-8",
+        "exotic-space-industries-remembrance-soundtrack-1",
+        "exotic-space-industries-remembrance-soundtrack-2",
+        "informatron",
+        "mferrari_graphics_pack_1",
+        "perel",
+        "rp_art_util",
+        "rp_steam_intermediates",
+        "rp_steam_roboports",
+        "zeus-wrath",
+        "zzz-nonstandard-beacons-continued"
+      ],
+      "observations": [],
+      "profiles": [
+        "esir"
+      ],
+      "status": "passed"
+    },
+    "factorio-plus": {
+      "evidence": {
+        "factorio-plus": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 piercing-rounds-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,military-2 piercing-rounds-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives,advanced-oil-processing piercing-rounds-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=laser,military-2 piercing-rounds-magazine=ok battery=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=processing-unit,military-2 piercing-rounds-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 piercing-rounds-magazine=ok battery=battery water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 piercing-rounds-magazine=ok uranium-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo uranium-rounds-magazine=ok uranium-235=ok processing-unit=ok"
+        ]
+      },
+      "observations": [],
+      "profiles": [
+        "factorio-plus"
+      ],
+      "status": "passed"
+    },
+    "guide-and-dusk": {
+      "observations": [
+        "SALVO_GRAPHICAL_PASS (346, 0, 673, 840)"
+      ],
+      "profiles": [
+        "lights-False",
+        "lights-True"
+      ],
+      "status": "passed"
+    },
+    "k2": {
+      "evidence": {
+        "k2-False-False": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 piercing-rounds-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,automation-2,military-2 piercing-rounds-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives,advanced-oil-processing piercing-rounds-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=laser,military-2 piercing-rounds-magazine=ok battery=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=processing-unit,military-2 piercing-rounds-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 piercing-rounds-magazine=ok battery=ok water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 piercing-rounds-magazine=ok uranium-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo uranium-rounds-magazine=ok uranium-235=ok processing-unit=ok"
+        ],
+        "k2-True-False": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 kr-armor-piercing-rifle-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,automation-2,military-2 kr-armor-piercing-rifle-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives,advanced-oil-processing kr-armor-piercing-rifle-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=laser,military-2 kr-armor-piercing-rifle-magazine=ok battery=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=processing-unit,military-2 kr-armor-piercing-rifle-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 kr-armor-piercing-rifle-magazine=ok battery=ok water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 kr-armor-piercing-rifle-magazine=ok uranium-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo kr-uranium-rifle-magazine=ok uranium-235=ok processing-unit=ok"
+        ],
+        "k2-True-True": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 kr-armor-piercing-rifle-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,automation-2,military-2 kr-armor-piercing-rifle-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives,advanced-oil-processing kr-armor-piercing-rifle-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=laser,military-2 kr-armor-piercing-rifle-magazine=ok battery=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=processing-unit,military-2 kr-armor-piercing-rifle-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 kr-armor-piercing-rifle-magazine=ok battery=ok water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 kr-armor-piercing-rifle-magazine=ok uranium-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo kr-uranium-rifle-magazine=ok uranium-235=ok processing-unit=ok"
+        ]
+      },
+      "observations": [],
+      "profiles": [
+        "k2-False-False",
+        "k2-True-False",
+        "k2-True-True"
+      ],
+      "status": "passed"
+    },
+    "matrix": {
+      "observations": [],
+      "profiles": [
+        "base",
+        "space",
+        "consumer",
+        "disable-last",
+        "disable-first",
+        "conflict",
+        "preset-needle-oath",
+        "preset-measured-volleys",
+        "preset-breach-doctrine",
+        "preset-tempered",
+        "preset-distant-thunder",
+        "preset-fortress-oath",
+        "preset-wildfire-doctrine",
+        "preset-crossfire",
+        "preset-saturation",
+        "preset-terminal-barrage",
+        "toggles-0-0",
+        "toggles-0-1",
+        "toggles-1-0",
+        "toggles-1-1",
+        "bullet-trails-False",
+        "bullet-trails-True"
+      ],
+      "status": "passed"
+    },
+    "nullius": {
+      "mod_archive": "nullius_2.1.3.zip",
+      "observations": [
+        "SALVO_CRAFT_PASS salvo-corrosive-magazine = 5; donor=nullius-magazine; machine=nullius-medium-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-demolitions-1; inputs=nullius-acid-sulfuric via nullius-acid-sulfuric, nullius-magazine via nullius-magazine, nullius-sodium-sulfate via nullius-sodium-sulfate; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x1",
+        "SALVO_CRAFT_PASS salvo-compound-magazine = 5; donor=nullius-magazine; machine=nullius-small-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-demolitions-1; inputs=cliff-explosives via nullius-improvised-explosive, nullius-battery-1 via nullius-battery-1, nullius-magazine via nullius-magazine; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x1",
+        "SALVO_CRAFT_PASS salvo-arc-magazine = 5; donor=nullius-magazine; machine=nullius-small-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-demolitions-1 + nullius-electronics-2; inputs=nullius-battery-1 via nullius-battery-1, nullius-magazine via nullius-magazine, nullius-processor-1 via nullius-processor-1; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x1",
+        "SALVO_CRAFT_PASS salvo-oxyfluoride-magazine = 5; donor=nullius-magazine; machine=nullius-medium-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-hydrocarbon-combustion-3; inputs=cliff-explosives via nullius-improvised-explosive, nullius-diesel via nullius-diesel, nullius-magazine via nullius-magazine; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x1",
+        "SALVO_CRAFT_PASS salvo-cryo-magazine = 5; donor=nullius-magazine; machine=nullius-medium-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-demolitions-1; inputs=nullius-battery-1 via nullius-battery-1, nullius-magazine via nullius-magazine, nullius-water via nullius-water; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x1",
+        "SALVO_CRAFT_PASS salvo-morphium-magazine = 5; donor=nullius-magazine; machine=nullius-small-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-electronics-3; inputs=nullius-magazine via nullius-magazine, nullius-plastic via nullius-plastic, nullius-processor-2 via nullius-processor-2; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x2, nullius-chemical-pack x1, nullius-physics-pack x1",
+        "SALVO_CRAFT_PASS salvo-hexafluoride-magazine = 5; donor=nullius-magazine; machine=nullius-medium-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-uranium-processing; inputs=nullius-acid-sulfuric via nullius-acid-sulfuric, nullius-magazine via nullius-magazine, nullius-uranium via nullius-uranium; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x2, nullius-physics-pack x2, nullius-astronomy-pack x1",
+        "SALVO_CRAFT_PASS salvo-neutron-magazine = 5; donor=nullius-magazine-2; machine=nullius-small-assembler-1; surface=nauvis; unlock=science in nullius-lab-1; prerequisites=nullius-wildlife-management-1; inputs=nullius-enriched-uranium via nullius-enriched-uranium, nullius-magazine-2 via nullius-magazine-2, nullius-processor-2 via nullius-processor-2; science=nullius-geology-pack x1, nullius-climatology-pack x1, nullius-mechanical-pack x1, nullius-electrical-pack x1, nullius-chemical-pack x1, nullius-physics-pack x1"
+      ],
+      "profiles": [
+        "setup",
+        "corrosive",
+        "compound",
+        "arc",
+        "oxyfluoride",
+        "cryo",
+        "morphium",
+        "hexafluoride",
+        "neutron"
+      ],
+      "status": "passed"
+    },
+    "py": {
+      "evidence": {
+        "py": [
+          "SALVO_RESEARCH compound parent=battery-mk01,explosives,military-2 piercing-rounds-magazine=ok battery-mk01=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,military-2 piercing-rounds-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=military-3,explosives piercing-rounds-magazine=ok explosives=ok light-oil=ok",
+          "SALVO_RESEARCH arc parent=basic-electronics,military-2 piercing-rounds-magazine=ok battery-mk01=ok advanced-circuit=ok",
+          "SALVO_RESEARCH morphium parent=advanced-circuit,military-2 piercing-rounds-magazine=ok processing-unit=ok plastic-bar=ok",
+          "SALVO_RESEARCH cryo parent=military-4 piercing-rounds-magazine=ok battery-mk01=ok water=ok",
+          "SALVO_RESEARCH hexafluoride parent=uranium-processing,military-2 piercing-rounds-magazine=ok u-238=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH neutron parent=uranium-ammo,advanced-circuit uranium-rounds-magazine=ok u-235=ok processing-unit=ok"
+        ]
+      },
+      "observations": [],
+      "profiles": [
+        "py"
+      ],
+      "status": "passed"
+    },
+    "saved-settings": {
+      "observations": [],
+      "profiles": [
+        "unlocked",
+        "locked",
+        "preset-only"
+      ],
+      "status": "passed"
+    },
+    "space-exploration": {
+      "mod_archive": "space-exploration_0.7.64.zip",
+      "observations": [
+        "SALVO_CRAFT_PASS salvo-compound-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-1; surface=nauvis; unlock=science in burner-lab; prerequisites=battery + explosives + military-2; inputs=battery via battery, explosives via explosives, piercing-rounds-magazine via piercing-rounds-magazine; science=automation-science-pack x1, logistic-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-corrosive-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-2; surface=nauvis; unlock=science in burner-lab; prerequisites=automation-2 + military-2 + sulfur-processing; inputs=piercing-rounds-magazine via piercing-rounds-magazine, sulfur via sulfur, sulfuric-acid via sulfuric-acid; science=automation-science-pack x1, logistic-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-oxyfluoride-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-2; surface=nauvis; unlock=science in burner-lab; prerequisites=advanced-oil-processing + automation-2 + explosives + military-3; inputs=explosives via explosives, light-oil via advanced-oil-processing, piercing-rounds-magazine via piercing-rounds-magazine; science=automation-science-pack x1, logistic-science-pack x1, military-science-pack x1, chemical-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-arc-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-1; surface=nauvis; unlock=science in burner-lab; prerequisites=battery + laser + military-2; inputs=advanced-circuit via advanced-circuit, battery via battery, piercing-rounds-magazine via piercing-rounds-magazine; science=automation-science-pack x1, logistic-science-pack x1, chemical-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-morphium-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-1; surface=nauvis; unlock=science in burner-lab; prerequisites=military-2 + processing-unit; inputs=piercing-rounds-magazine via piercing-rounds-magazine, plastic-bar via plastic-bar, processing-unit via processing-unit; science=automation-science-pack x1, logistic-science-pack x1, chemical-science-pack x1, se-rocket-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-cryo-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-2; surface=nauvis; unlock=science in burner-lab; prerequisites=military-4; inputs=battery via battery, piercing-rounds-magazine via piercing-rounds-magazine, water via offshore-pump; science=automation-science-pack x1, logistic-science-pack x1, military-science-pack x1, chemical-science-pack x1, se-rocket-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-hexafluoride-magazine = 5; donor=piercing-rounds-magazine; machine=assembling-machine-2; surface=nauvis; unlock=science in burner-lab; prerequisites=military-2 + uranium-processing; inputs=piercing-rounds-magazine via piercing-rounds-magazine, sulfuric-acid via sulfuric-acid, uranium-238 via uranium-processing; science=automation-science-pack x1, logistic-science-pack x1, chemical-science-pack x1, se-rocket-science-pack x1",
+        "SALVO_CRAFT_PASS salvo-neutron-magazine = 5; donor=uranium-rounds-magazine; machine=assembling-machine-1; surface=nauvis; unlock=science in se-space-science-lab; prerequisites=uranium-ammo; inputs=processing-unit via processing-unit, uranium-235 via uranium-processing, uranium-rounds-magazine via uranium-rounds-magazine; science=automation-science-pack x1, logistic-science-pack x1, military-science-pack x1, chemical-science-pack x1, se-rocket-science-pack x1, space-science-pack x1"
+      ],
+      "profiles": [
+        "setup",
+        "compound",
+        "corrosive",
+        "oxyfluoride",
+        "arc",
+        "morphium",
+        "cryo",
+        "hexafluoride",
+        "neutron"
+      ],
+      "status": "passed"
+    },
+    "spaced": {
+      "evidence": {
+        "spaced-False-False": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 piercing-rounds-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,automation-2,military-2 piercing-rounds-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=tungsten-carbide,explosives,military-2 piercing-rounds-magazine=ok tungsten-carbide=ok explosives=ok",
+          "SALVO_RESEARCH arc parent=electromagnetic-plant,military-2 piercing-rounds-magazine=ok supercapacitor=ok holmium-plate=ok",
+          "SALVO_RESEARCH morphium parent=bioflux,military-2 piercing-rounds-magazine=ok bioflux=ok advanced-circuit=ok",
+          "SALVO_RESEARCH cryo parent=cryogenic-plant piercing-rounds-magazine=ok fluoroketone-cold=ok lithium-plate=ok",
+          "SALVO_RESEARCH hexafluoride parent=cryogenic-plant piercing-rounds-magazine=ok uranium-238=ok fluorine=ok",
+          "SALVO_RESEARCH neutron parent=quantum-processor,uranium-ammo uranium-rounds-magazine=ok quantum-processor=ok uranium-235=ok"
+        ],
+        "spaced-True-False": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 kr-armor-piercing-rifle-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,automation-2,military-2 kr-armor-piercing-rifle-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=tungsten-carbide,explosives,military-2 kr-armor-piercing-rifle-magazine=ok tungsten-carbide=ok explosives=ok",
+          "SALVO_RESEARCH arc parent=electromagnetic-plant,military-2 kr-armor-piercing-rifle-magazine=ok supercapacitor=ok holmium-plate=ok",
+          "SALVO_RESEARCH morphium parent=bioflux,military-2 kr-armor-piercing-rifle-magazine=ok bioflux=ok advanced-circuit=ok",
+          "SALVO_RESEARCH cryo parent=cryogenic-plant kr-armor-piercing-rifle-magazine=ok fluoroketone-cold=ok lithium-plate=ok",
+          "SALVO_RESEARCH hexafluoride parent=cryogenic-plant kr-armor-piercing-rifle-magazine=ok uranium-238=ok fluorine=ok",
+          "SALVO_RESEARCH neutron parent=quantum-processor,uranium-ammo kr-uranium-rifle-magazine=ok quantum-processor=ok uranium-235=ok"
+        ],
+        "spaced-True-True": [
+          "SALVO_RESEARCH compound parent=battery,explosives,military-2 kr-armor-piercing-rifle-magazine=ok battery=ok explosives=ok",
+          "SALVO_RESEARCH corrosive parent=sulfur-processing,automation-2,military-2 kr-armor-piercing-rifle-magazine=ok sulfur=ok sulfuric-acid=ok",
+          "SALVO_RESEARCH oxyfluoride parent=tungsten-carbide,explosives,military-2 kr-armor-piercing-rifle-magazine=ok tungsten-carbide=ok explosives=ok",
+          "SALVO_RESEARCH arc parent=electromagnetic-plant,military-2 kr-armor-piercing-rifle-magazine=ok supercapacitor=ok holmium-plate=ok",
+          "SALVO_RESEARCH morphium parent=bioflux,military-2 kr-armor-piercing-rifle-magazine=ok bioflux=ok advanced-circuit=ok",
+          "SALVO_RESEARCH cryo parent=cryogenic-plant kr-armor-piercing-rifle-magazine=ok fluoroketone-cold=ok lithium-plate=ok",
+          "SALVO_RESEARCH hexafluoride parent=cryogenic-plant kr-armor-piercing-rifle-magazine=ok uranium-238=ok fluorine=ok",
+          "SALVO_RESEARCH neutron parent=quantum-processor,uranium-ammo kr-uranium-rifle-magazine=ok quantum-processor=ok uranium-235=ok"
+        ]
+      },
+      "observations": [],
+      "profiles": [
+        "spaced-False-False",
+        "spaced-True-False",
+        "spaced-True-True"
+      ],
+      "status": "passed"
+    },
+    "turrets": {
+      "observations": [
+        "SALVO_TURRETS_PASS bullet=17 shotgun=2 rampant=2 longest=52",
+        "SALVO_TURRET_COMPAT_PASS specialist digest 83 681663882",
+        "SALVO_COMBAT_PASS at-gatling-turret and gun-ammo-turret-rampant-arsenal: one round, two damage channels and one status each"
+      ],
+      "profiles": [
+        "library",
+        "standalone",
+        "armed",
+        "fire"
+      ],
+      "status": "passed"
+    }
+  },
+  "factorio": "2.1.25",
+  "sha256": "40e55e2f1c7e5fa44964430c3a1b5a66ad30ad168427d905f344664b87591924",
+  "version": "1.0.1"
+}

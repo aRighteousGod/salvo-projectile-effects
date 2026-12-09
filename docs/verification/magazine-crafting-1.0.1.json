@@ -1,0 +1,1528 @@
+{
+  "factorio": "Version: 2.1.25 (build 88022, win64, steam)",
+  "archive": "salvo-projectile-effects_1.0.1.zip",
+  "sha256": "40e55e2f1c7e5fa44964430c3a1b5a66ad30ad168427d905f344664b87591924",
+  "profiles": {
+    "base": {
+      "realistic_weapons": null,
+      "additional_packages": [],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "laser",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "battery": "battery",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfur": "sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-4"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "water": "offshore-pump"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "uranium-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfuric-acid": "sulfuric-acid",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "processing-unit"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "plastic-bar": "plastic-bar",
+            "processing-unit": "processing-unit"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "processing-unit": "processing-unit",
+            "uranium-235": "uranium-processing",
+            "uranium-rounds-magazine": "uranium-rounds-magazine"
+          },
+          "donor": "uranium-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "advanced-oil-processing",
+            "explosives",
+            "military-3"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "light-oil": "advanced-oil-processing",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        }
+      }
+    },
+    "bobs": {
+      "realistic_weapons": null,
+      "additional_packages": [
+        "bobassembly_3.0.3.zip",
+        "bobelectronics_3.0.1.zip",
+        "bobenemies_3.0.1.zip",
+        "boblibrary_3.0.2.zip",
+        "boblogistics_3.0.3.zip",
+        "bobmining_3.0.2.zip",
+        "bobmodules_3.0.1.zip",
+        "bobores_3.0.1.zip",
+        "bobplates_3.0.3.zip",
+        "bobpower_3.0.2.zip",
+        "bobrevamp_3.0.1.zip",
+        "bobtech_3.0.1.zip",
+        "bobwarfare_3.0.3.zip"
+      ],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "advanced-circuit",
+            "laser",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "battery": "battery",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfur": "bob-sulfur-2",
+            "sulfuric-acid": "bob-sulfuric-acid-2"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-4"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "water": "offshore-pump"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "uranium-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfuric-acid": "bob-sulfuric-acid-2",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "processing-unit"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "plastic-bar": "plastic-bar",
+            "processing-unit": "processing-unit"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "processing-unit": "processing-unit",
+            "uranium-235": "uranium-processing",
+            "uranium-rounds-magazine": "uranium-rounds-magazine"
+          },
+          "donor": "uranium-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "explosives",
+            "military-3"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "light-oil": "bob-oil-processing",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        }
+      }
+    },
+    "k2": {
+      "realistic_weapons": false,
+      "additional_packages": [
+        "ChangeInserterDropLane_1.3.0.zip",
+        "Krastorio2Assets_2.1.0.zip",
+        "Krastorio2MenuSimulations_2.1.0.zip",
+        "Krastorio2_2.1.4.zip",
+        "flib_0.17.2.zip"
+      ],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "laser",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "battery": "battery",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "automation-2",
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfur": "sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "kr-advanced-lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-4"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "water": "offshore-pump"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "uranium-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfuric-acid": "sulfuric-acid",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "processing-unit"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "plastic-bar": "plastic-bar",
+            "processing-unit": "processing-unit"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "kr-advanced-lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "processing-unit": "processing-unit",
+            "uranium-235": "uranium-processing",
+            "uranium-rounds-magazine": "uranium-rounds-magazine"
+          },
+          "donor": "uranium-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "advanced-oil-processing",
+            "explosives",
+            "military-3"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "light-oil": "advanced-oil-processing",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        }
+      }
+    },
+    "k2-realistic": {
+      "realistic_weapons": true,
+      "additional_packages": [
+        "ChangeInserterDropLane_1.3.0.zip",
+        "Krastorio2Assets_2.1.0.zip",
+        "Krastorio2MenuSimulations_2.1.0.zip",
+        "Krastorio2_2.1.4.zip",
+        "flib_0.17.2.zip"
+      ],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "laser",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "battery": "battery",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "automation-2",
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "sulfur": "sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "kr-advanced-lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-4"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "water": "offshore-pump"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "uranium-processing"
+          ],
+          "ingredient_sources": {
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "sulfuric-acid": "sulfuric-acid",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "processing-unit"
+          ],
+          "ingredient_sources": {
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "plastic-bar": "plastic-bar",
+            "processing-unit": "processing-unit"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "kr-advanced-lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1",
+            "utility-science-pack x1"
+          ],
+          "prerequisites": [
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "kr-uranium-rifle-magazine": "kr-uranium-rifle-magazine",
+            "processing-unit": "processing-unit",
+            "uranium-235": "uranium-processing"
+          },
+          "donor": "kr-uranium-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "military-science-pack x1",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "advanced-oil-processing",
+            "explosives",
+            "military-3"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "light-oil": "advanced-oil-processing"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        }
+      }
+    },
+    "py": {
+      "realistic_weapons": null,
+      "additional_packages": [
+        "cargo-bays-and-unloaders_1.0.2.zip",
+        "enable-all-feature-flags_1.1.0.zip",
+        "pyalienlife_3.1.9.zip",
+        "pyalienlifegraphics2_3.1.0.zip",
+        "pyalienlifegraphics3_3.1.0.zip",
+        "pyalienlifegraphics_3.1.1.zip",
+        "pyalternativeenergy_3.2.12.zip",
+        "pyalternativeenergygraphics_3.1.1.zip",
+        "pycoalprocessing_3.1.9.zip",
+        "pycoalprocessinggraphics_3.1.1.zip",
+        "pyfusionenergy_3.1.6.zip",
+        "pyfusionenergygraphics_3.1.1.zip",
+        "pyhightech_3.1.5.zip",
+        "pyhightechgraphics_3.1.1.zip",
+        "pyindustry_3.1.6.zip",
+        "pyindustrygraphics_3.1.1.zip",
+        "pypetroleumhandling_3.1.5.zip",
+        "pypetroleumhandlinggraphics_3.1.1.zip",
+        "pypostprocessing_3.1.8.zip",
+        "pyrawores_3.1.4.zip",
+        "pyraworesgraphics_3.1.1.zip"
+      ],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x6",
+            "py-science-pack-1 x3",
+            "logistic-science-pack x2",
+            "py-science-pack-2 x1"
+          ],
+          "prerequisites": [
+            "basic-electronics",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "battery-mk01": "battery-mk01",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x2",
+            "py-science-pack-1 x1"
+          ],
+          "prerequisites": [
+            "battery-mk01",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery-mk01": "battery-mk01",
+            "explosives": "explosive-glycerol",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x3",
+            "py-science-pack-1 x2",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfur": "extract-sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x60",
+            "py-science-pack-1 x30",
+            "logistic-science-pack x20",
+            "military-science-pack x10",
+            "py-science-pack-2 x10",
+            "chemical-science-pack x6",
+            "py-science-pack-3 x3",
+            "production-science-pack x2",
+            "py-science-pack-4 x1"
+          ],
+          "prerequisites": [
+            "military-4"
+          ],
+          "ingredient_sources": {
+            "battery-mk01": "battery-mk01",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "water": "offshore-pump"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x6",
+            "py-science-pack-1 x3",
+            "logistic-science-pack x2",
+            "py-science-pack-2 x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "uranium-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfuric-acid": "sulfuric-acid",
+            "u-238": "split-yellowcake"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x20",
+            "py-science-pack-1 x10",
+            "logistic-science-pack x6",
+            "py-science-pack-2 x3",
+            "chemical-science-pack x2",
+            "py-science-pack-3 x1"
+          ],
+          "prerequisites": [
+            "advanced-circuit",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "plastic-bar": "aromatics-to-plastic",
+            "processing-unit": "processing-unit"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x10",
+            "py-science-pack-1 x6",
+            "logistic-science-pack x3",
+            "military-science-pack x2",
+            "py-science-pack-2 x2",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "advanced-circuit",
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "processing-unit": "processing-unit",
+            "u-235": "split-yellowcake",
+            "uranium-rounds-magazine": "uranium-rounds-magazine"
+          },
+          "donor": "uranium-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x10",
+            "py-science-pack-1 x6",
+            "logistic-science-pack x3",
+            "military-science-pack x2",
+            "py-science-pack-2 x2",
+            "chemical-science-pack x1"
+          ],
+          "prerequisites": [
+            "explosives",
+            "military-3"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosive-glycerol",
+            "light-oil": "light-oil_from_syngas",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        }
+      }
+    },
+    "space-age": {
+      "realistic_weapons": null,
+      "additional_packages": [],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1",
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "electromagnetic-plant",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "holmium-plate": "holmium-plate",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "supercapacitor": "supercapacitor"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "fulgora",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfur": "sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1",
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1"
+          ],
+          "prerequisites": [
+            "cryogenic-plant"
+          ],
+          "ingredient_sources": {
+            "fluoroketone-cold": "fluoroketone-cooling",
+            "lithium-plate": "lithium-plate",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "aquilo",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1",
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1"
+          ],
+          "prerequisites": [
+            "cryogenic-plant",
+            "uranium-processing"
+          ],
+          "ingredient_sources": {
+            "fluorine": "pumpjack/fluorine-vent",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "aquilo",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1",
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "bioflux",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "bioflux": "bioflux",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "gleba",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1",
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1",
+            "cryogenic-science-pack x1"
+          ],
+          "prerequisites": [
+            "quantum-processor",
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "quantum-processor": "quantum-processor",
+            "uranium-235": "uranium-processing",
+            "uranium-rounds-magazine": "uranium-rounds-magazine"
+          },
+          "donor": "uranium-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1",
+            "chemical-science-pack x1",
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "explosives",
+            "military-2",
+            "tungsten-carbide"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "tungsten-carbide": "tungsten-carbide"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "vulcanus",
+          "magazines": 5
+        }
+      }
+    },
+    "spaced": {
+      "realistic_weapons": false,
+      "additional_packages": [
+        "ChangeInserterDropLane_1.3.0.zip",
+        "Krastorio2-spaced-out_2.0.19.zip",
+        "Krastorio2Assets_2.1.0.zip",
+        "Krastorio2MenuSimulations_2.1.0.zip",
+        "Krastorio2_2.1.4.zip",
+        "flib_0.17.2.zip",
+        "k2so-assets_1.0.7.zip"
+      ],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "electromagnetic-plant",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "holmium-plate": "holmium-plate",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "supercapacitor": "supercapacitor"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "fulgora",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "automation-2",
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "sulfur": "sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "kr-advanced-tech-card x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1"
+          ],
+          "prerequisites": [
+            "cryogenic-plant"
+          ],
+          "ingredient_sources": {
+            "fluoroketone-cold": "fluoroketone-cooling",
+            "lithium-plate": "lithium-plate",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "aquilo",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "kr-advanced-tech-card x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1"
+          ],
+          "prerequisites": [
+            "cryogenic-plant"
+          ],
+          "ingredient_sources": {
+            "fluorine": "pumpjack/fluorine-vent",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "aquilo",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "bioflux",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "bioflux": "bioflux",
+            "piercing-rounds-magazine": "piercing-rounds-magazine"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "gleba",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "kr-advanced-tech-card x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1",
+            "cryogenic-science-pack x1"
+          ],
+          "prerequisites": [
+            "quantum-processor",
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "quantum-processor": "quantum-processor",
+            "uranium-235": "uranium-processing",
+            "uranium-rounds-magazine": "uranium-rounds-magazine"
+          },
+          "donor": "uranium-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "explosives",
+            "military-2",
+            "tungsten-carbide"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "piercing-rounds-magazine": "piercing-rounds-magazine",
+            "tungsten-carbide": "tungsten-carbide"
+          },
+          "donor": "piercing-rounds-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "vulcanus",
+          "magazines": 5
+        }
+      }
+    },
+    "spaced-realistic": {
+      "realistic_weapons": true,
+      "additional_packages": [
+        "ChangeInserterDropLane_1.3.0.zip",
+        "Krastorio2-spaced-out_2.0.19.zip",
+        "Krastorio2Assets_2.1.0.zip",
+        "Krastorio2MenuSimulations_2.1.0.zip",
+        "Krastorio2_2.1.4.zip",
+        "flib_0.17.2.zip",
+        "k2so-assets_1.0.7.zip"
+      ],
+      "families": {
+        "arc": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "electromagnetic-plant",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "holmium-plate": "holmium-plate",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "supercapacitor": "supercapacitor"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "fulgora",
+          "magazines": 5
+        },
+        "compound": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "battery",
+            "explosives",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "battery": "battery",
+            "explosives": "explosives",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "corrosive": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "automation-science-pack x1",
+            "logistic-science-pack x1"
+          ],
+          "prerequisites": [
+            "automation-2",
+            "military-2",
+            "sulfur-processing"
+          ],
+          "ingredient_sources": {
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "sulfur": "sulfur",
+            "sulfuric-acid": "sulfuric-acid"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "cryo": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "kr-advanced-tech-card x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1"
+          ],
+          "prerequisites": [
+            "cryogenic-plant"
+          ],
+          "ingredient_sources": {
+            "fluoroketone-cold": "fluoroketone-cooling",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "lithium-plate": "lithium-plate"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "aquilo",
+          "magazines": 5
+        },
+        "hexafluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "kr-advanced-tech-card x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1"
+          ],
+          "prerequisites": [
+            "cryogenic-plant"
+          ],
+          "ingredient_sources": {
+            "fluorine": "pumpjack/fluorine-vent",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "uranium-238": "uranium-processing"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-2",
+          "surface": "aquilo",
+          "magazines": 5
+        },
+        "morphium": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "bioflux",
+            "military-2"
+          ],
+          "ingredient_sources": {
+            "advanced-circuit": "advanced-circuit",
+            "bioflux": "bioflux",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "gleba",
+          "magazines": 5
+        },
+        "neutron": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "production-science-pack x1",
+            "utility-science-pack x1",
+            "space-science-pack x1",
+            "kr-advanced-tech-card x1",
+            "metallurgic-science-pack x1",
+            "agricultural-science-pack x1",
+            "electromagnetic-science-pack x1",
+            "cryogenic-science-pack x1"
+          ],
+          "prerequisites": [
+            "quantum-processor",
+            "uranium-ammo"
+          ],
+          "ingredient_sources": {
+            "kr-uranium-rifle-magazine": "kr-uranium-rifle-magazine",
+            "quantum-processor": "quantum-processor",
+            "uranium-235": "uranium-processing"
+          },
+          "donor": "kr-uranium-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "nauvis",
+          "magazines": 5
+        },
+        "oxyfluoride": {
+          "lab": "lab",
+          "science_per_cycle": [
+            "space-science-pack x1"
+          ],
+          "prerequisites": [
+            "explosives",
+            "military-2",
+            "tungsten-carbide"
+          ],
+          "ingredient_sources": {
+            "explosives": "explosives",
+            "kr-armor-piercing-rifle-magazine": "kr-armor-piercing-rifle-magazine",
+            "tungsten-carbide": "tungsten-carbide"
+          },
+          "donor": "kr-armor-piercing-rifle-magazine",
+          "assembler": "assembling-machine-1",
+          "surface": "vulcanus",
+          "magazines": 5
+        }
+      }
+    }
+  },
+  "passed_batches": 64,
+  "finished_magazines": 320,
+  "method": "Each family reopens its profile's new-game save. Only ancestors are marked researched. Before queuing the child technology the fixture checks its recipe is locked, its ingredients have unlocked sources, and a buildable lab accepts its science packs. The lab consumes science, the newly enabled recipe is set in a native assembler, and exactly one batch finishes. The fixture supplies science packs, recipe inputs, power, and heat where needed."
+}

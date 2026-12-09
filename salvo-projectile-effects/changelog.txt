@@ -1,0 +1,25 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-12-08
+  Features:
+    - Standalone SALVO gives firearm, piercing and uranium magazines their own projectile and impact effects. Arc, Compound, Corrosive, Cryo, Hexafluoride, Morphium, Neutron and Oxyfluoride are now craftable magazines.
+    - In vanilla and Space Age, five piercing magazines plus a payload produce five exotic magazines in ten seconds. Neutron uses five uranium magazines.
+    - Each exotic magazine has its own lab technology. It takes ten cycles of ten seconds and uses science packs already available on its branch. Prerequisites cover the donor magazine, payload and assembler, including on Space Age planets.
+    - Ballistic Divergence gives bullets and shotgun pellets travel time and spread. Pyric Radiance lights projectiles, muzzle flashes, fires and explosions. Each has its own startup switch and ten presets. Both default to Tempered.
+    - Added cold, radiological, morphium, oxyfluoride burn and hexafluoride etching damage. Matching resistances carry over to these damage types, including enemy weaknesses and immunities.
+    - Added a standalone Informatron field guide with research tips and descriptions of each magazine's lingering damage.
+  Changes:
+    - Krastorio 2 and Krastorio 2 Spaced Out use their native rifle magazines, projectile flight and aiming settings when Realistic weapons is enabled.
+    - Magazine research follows the native technology trees in Space Exploration, Bob's and Pyanodons. Nullius uses its own magazines, payload ingredients and assemblers.
+    - Added support for bullet-fed turrets from Rampant Arsenal (Fork), Additional Turrets and other turret packs. SALVO removes duplicate tracers when Bullet Trails is installed. Distant Misfires takes over ballistics and Fire Lights takes over lighting when installed.
+    - ESIR and Ultracube automatically use SALVO as a graphics library. Switching an existing standalone game to library-only mode removes SALVO's exotic magazines, including stacks in inventories and turrets.
+  Modding:
+    - Added a settings-stage Lua API. Call disable_standalone() for a graphics-only integration, or use lock_preset() to select and hide a module's preset and optionally lock its enable switch.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-08
+  Features:
+    - Added eleven small-arms visual families: Firearm, Piercing, Uranium, Arc, Compound, Corrosive, Cryo, Hexafluoride, Morphium, Neutron, and Oxyfluoride. Each has its own projectile body, wake, instant-hit tracer, and impact bursts.
+    - Added muzzle flashes, lingering target effects, and magazine ground pictures for all eight exotic families. Six shed particles that linger where they were released, including Cryo snowflakes and Compound sparks.
+    - Added a data-stage Lua API for registering a complete family or selecting individual effects. The mod includes an integration guide and a working Cryo example.
+    - Added independent Lean and Standard settings for flight, impacts, and lingering effects, plus separate scales for projectile bodies, flight effects, and impacts.
