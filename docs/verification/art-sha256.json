@@ -211,5 +211,6 @@
   "graphics/items/exotic-magazines/hexafluoride-ammo.png": "1bfd74918dbae6263cfd01c68130adfac22c5be010a4e319c80af90813363884",
   "graphics/items/exotic-magazines/morphium-ammo.png": "fb0d4294625744b4457eaa2a0b6e01d512fd10739c399425dbc2526d9fea2099",
   "graphics/items/exotic-magazines/neutron-ammo.png": "1e8ed83ea47a5967f7b72160b6b8afd4bf7d1f9e60af03d9bd80ea0e48d3d161",
-  "graphics/items/exotic-magazines/oxyfluoride-ammo.png": "dac49a044c384f85a5ed7f265ab6dd62b79ff4082ec16c480c7b5698309e9d7d"
+  "graphics/items/exotic-magazines/oxyfluoride-ammo.png": "dac49a044c384f85a5ed7f265ab6dd62b79ff4082ec16c480c7b5698309e9d7d",
+  "thumbnail.png": "7bcbcaaff2e858e6181e741b2bc9e9e8a0a0f44887f23c840cfe3d33664da2b8"
 }

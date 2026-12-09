@@ -1,8 +1,8 @@
 {
-  "sha256": "21c4818560c4a9edf1a63d4e15cd6a38e97f44287d3db0e998872193e7e296a2",
-  "zip_bytes": 18955060,
-  "verified_pngs": 213,
-  "packaged_files": 222,
+  "sha256": "40996a657908644daf8cbbd15e2214960e0ca719bf2028ba8cf633336dfc0c83",
+  "zip_bytes": 18973154,
+  "verified_pngs": 214,
+  "packaged_files": 223,
   "effect_sheets": 205,
   "magazine_pictures": 8,
   "pngs_matching_extraction": 184,
@@ -38,5 +38,8 @@
     "graphics/bullet-lingering/compound-release-7.png",
     "graphics/bullet-lingering/compound-release-8.png",
     "graphics/bullet-lingering/compound-release-9.png"
-  ]
+  ],
+  "gameplay_pngs": 213,
+  "thumbnail_sha256": "7bcbcaaff2e858e6181e741b2bc9e9e8a0a0f44887f23c840cfe3d33664da2b8",
+  "previous_art_only_zip_sha256": "21c4818560c4a9edf1a63d4e15cd6a38e97f44287d3db0e998872193e7e296a2"
 }

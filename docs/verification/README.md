@@ -4,7 +4,8 @@ The [extraction hashes](extraction-art-sha256.json) and [first ZIP inventory](ex
 | Evidence | Result on Factorio 2.1.25 |
 |---|---|
 | [Stationary impact capture](impact-contact.json) | All eleven families fired against a medium biter in Lean and Standard, with both projectile and instant delivery. The range sampled each burst at the contact point throughout playback and checked that traveling rounds expired on contact. |
-| [Current ZIP inventory](package.json) | 213 PNGs and 222 entries. The inventory records which sheets differ from the original extraction. Each ZIP member matches its installable source file. |
+| [Portal upload ZIP](portal-release.json) | Factorio 2.1.25 created saves with base, the standalone packaged library, and its separate consumer. Base and standalone share prototype-list checksum 2955447631. The consumer exercised all eleven families and confirmed the vanilla ammo table stayed identical. |
+| [Current ZIP inventory](package.json) | 213 gameplay PNGs plus the 144-pixel portal thumbnail, across 223 entries. The inventory records which sheets differ from the original extraction. Each ZIP member matches its installable source file. |
 | [Exotic Ultra renders](exotic-ultra.json) | 162 exotic effect sheets have Ultra provenance across both gameplay fidelity settings. Five lingering reactions were rendered from their approved NeXus caches. The eight magazine pictures retain their original raster art. |
 | [Base only](baseline.json), [SALVO installed](standalone.json), [separate consumer](consumer.json) | The complete vanilla ammo prototype table has the same digest in all three runs. |
 | [ESIR magazine scenario](exotic-magazines-standard-ballistic.json) | 31 native checks passed for the assembled magazines, crafting components, and mod selection. |

@@ -13,7 +13,7 @@ identity = f"{info['name']}_{info['version']}"
 archive = root / "releases" / (identity + ".zip")
 archive.parent.mkdir(exist_ok=True)
 files = sorted(path for path in mod.rglob("*") if path.is_file())
-assert all(path.suffix != ".png" or path.is_relative_to(mod/"graphics") for path in files)
+assert all(path.suffix != ".png" or path == mod/"thumbnail.png" or path.is_relative_to(mod/"graphics") for path in files)
 with tempfile.NamedTemporaryFile(dir=archive.parent, delete=False) as temp:
     stage = Path(temp.name)
 try:

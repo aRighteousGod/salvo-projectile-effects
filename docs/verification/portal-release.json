@@ -1,0 +1,24 @@
+{
+  "version": "2.1.25",
+  "zip_sha256": "40996a657908644daf8cbbd15e2214960e0ca719bf2028ba8cf633336dfc0c83",
+  "runs": [
+    {
+      "profile": "base",
+      "created_save": true,
+      "registered_all_families": false,
+      "prototype_list_checksum": "2955447631"
+    },
+    {
+      "profile": "standalone",
+      "created_save": true,
+      "registered_all_families": false,
+      "prototype_list_checksum": "2955447631"
+    },
+    {
+      "profile": "consumer",
+      "created_save": true,
+      "registered_all_families": true,
+      "prototype_list_checksum": "463032633"
+    }
+  ]
+}

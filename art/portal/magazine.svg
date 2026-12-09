@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768">
+  <title>Open steel magazine with thin folded edges</title>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101619"/><stop offset=".64" stop-color="#141c21"/><stop offset="1" stop-color="#20272a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#9ba8a7"/><stop offset=".28" stop-color="#526168"/><stop offset=".58" stop-color="#35434a"/><stop offset="1" stop-color="#677579"/>
+    </linearGradient>
+    <linearGradient id="chamber" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#121a1f"/><stop offset=".68" stop-color="#080e13"/><stop offset="1" stop-color="#19252b"/>
+    </linearGradient>
+  </defs>
+  <rect width="768" height="768" fill="url(#ground)"/>
+  <!-- The folded upper lips and shallow angled floor plate define the magazine silhouette. -->
+  <path d="m200 58 30-27 25 1-4 26 362 3 22-28 36 2 36 24-4 108
+    c-5 158-26 305-84 465l-24 65-37 31-493-35-29-25 17-71c45-174 69-359 80-484l14-36z"
+    fill="url(#steel)" stroke="#060b0e" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m199 71 37-11 372 5 34-18 40 22-5 105c-7 155-29 301-82 452l-16 40-31 30-476-35
+    15-63c43-170 68-350 81-478l11-30z" fill="url(#chamber)" stroke="#2d383d" stroke-width="7"/>
+  <path d="m196 73 38-12 375 5 32-19 35 18" fill="none" stroke="#b0a083" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m194 81-19 34c-15 142-42 328-86 506" fill="none" stroke="#859191" stroke-opacity=".55" stroke-width="3"/>
+  <path d="m692 80-4 93c-7 163-32 315-85 460" fill="none" stroke="#9aa9a7" stroke-opacity=".6" stroke-width="3"/>
+  <path d="m56 641 18-17 498 37 23 19-13 35-30 15-486-36-25-17z" fill="#46545a" stroke="#0b1114" stroke-width="7" stroke-linejoin="round"/>
+  <path d="m62 649 20-11 478 35 18 11-24 16-480-35z" fill="#718185"/>
+  <path d="m76 665 476 35-10 11-465-34z" fill="#29363d"/>
+  <path d="m83 638 466 34" stroke="#b7a587" stroke-width="3"/>
+</svg>
